@@ -1,0 +1,41 @@
+# EEPY Games Project I: The Goonies
+
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/162115735/7735fad0-f1ae-44a0-b8da-2cb103a39caf)
+
+_EEPY Games logo_
+
+## Our team
+
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/162115735/6c792b56-dc98-435f-862e-6242b6900cbf)
+
+### Team members:
+
+_**Francisco Javier Pedreño Monge:**_
+- Code, Q&A
+- GitHub: **[Wakiren](https://github.com/Wakiren)**
+
+_**Alba Fernández Hernández:**_
+- Art & Design, Management
+- GitHub: **[aria00015](https://github.com/aria00015)**
+
+# The Goonies
+
+The Goonies is a 1986 platform game based on the film of the same name produced by Konami for the Family Computer in Japan. It was later re-released in Disk System format in 1988. While the game was never officially sold in North America, an arcade port was released for the Vs. System under the title Vs. The Goonies. A sequel was released titled The Goonies II, which saw a worldwide retail release.
+
+The game roughly follows the film, the main character being Mikey, with stages resembling the restaurant, caverns and a pirate ship. The game also recreates one scene from the film where the Goonies are on a beach watching The Inferno ship sail away. Throughout the journey, Mikey has to find three keys and one Goonie for each level. He does so by using bombs to blow open the doors concealing them. Mikey can advance to next level after finding the three keys, but in order to really 'finish' the game, Mikey must also free all the Goonies to access the game's final level. Otherwise, the game will restart from the first level.
+
+   ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/162115735/e8288a6c-1c0b-44f9-ae83-d0460b56a88f)
+
+## INDEX
+
+1.  General analysis
+
+2. Design
+
+3. UI
+
+4. Audio
+
+5. Art
+
+6. External links
