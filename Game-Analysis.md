@@ -10,8 +10,6 @@
 
 - History
 
-- External links
-
 # Genre
 
 The Goonies is a 1986 platform game based on the film of the same name produced by Konami for the Family Computer in Japan. It was later re-released in Disk System format in 1988. While the game was never officially sold in North America, an arcade port was released for the Vs. System under the title Vs. The Goonies. A sequel was released titled The Goonies II, which saw a worldwide retail release.
@@ -36,7 +34,7 @@ This ver­sion of The Goonies was de­sig­ned for the Nin­ten­do En­ter­tai
 
 # History
 
-
+Konami
 
 # External links
 
