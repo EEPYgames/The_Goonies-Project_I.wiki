@@ -35,6 +35,3 @@ This ver­sion of The Goonies was de­sig­ned for the Nin­ten­do En­ter­tai
 # History
 
 Konami
-
-# External links
-
