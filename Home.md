@@ -6,7 +6,7 @@ _EEPY Games logo_
 
 ## Our team
 
-![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/162115735/6c792b56-dc98-435f-862e-6242b6900cbf)
+![WhatsApp Image 2024-03-06 at 21 06 05](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/9cb5eafe-f041-42cc-8657-aa1ce9c0f047)
 
 ### Team members:
 
