@@ -1,12 +1,12 @@
 ## INDEX
 
-* [Genre](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Game-Analysis/_edit#Genre)
+* [Genre](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Game-Analysis#Genre)
 
-* [Similar games](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Game-Analysis/_edit#Similar-games)
+* [Similar games](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Game-Analysis#Similar-games)
 
-* [Technical profile](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Game-Analysis/_edit#Technical-profile)
+* [Technical profile](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Game-Analysis#Technical-profile)
 
-* [History of the game](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Game-Analysis/_edit#History-of-the-game)
+* [History of the game](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Game-Analysis#History-of-the-game)
 
 # Genre
 
