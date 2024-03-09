@@ -43,6 +43,6 @@ The game included a manual which explained how to play, the characters and the c
 
 In the Characters and attacks category you can find the sprites and animations of the player, enemies and other characters that appear in the playable part of the game with their respective attacks or effects.
 
-[Click Here](https://github.com/EEPYgames/The_Goonies-Project_I/tree/main/Characters%20and%20Attacks/Attacks%20and%20effects) to see the sprites of the Characters and their attacks
+[Click Here](https://github.com/EEPYgames/The_Goonies-Project_I/tree/main/Characters%20and%20Attacks) to see the sprites of the Characters and their attacks
 
 # Level Art
