@@ -6,7 +6,7 @@
 
 * [Technical profile](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Game-Analysis/_edit#Technical-profile)
 
-* [History](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Game-Analysis/_edit#History)
+* [History of the game](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Game-Analysis/_edit#History-of-the-game)
 
 # Genre
 
@@ -117,7 +117,7 @@ _One of the many models of the MSX home computer_
 
 * _**Video output:**_ It could be [composite](https://en.wikipedia.org/wiki/Composite_video), [RGB](https://en.wikipedia.org/wiki/RGB_color_model), or [S-video](https://en.wikipedia.org/wiki/S-Video).
 
-# History
+# History of the game
 
 [The Goonies](https://en.wikipedia.org/wiki/The_Goonies_(1985_video_game)) video game has a bit of a complex history, with multiple versions released on different platforms, the first one being released in 1985 by [Datasoft](https://en.wikipedia.org/wiki/Datasoft) to coincide with the popularity of the movie. It was an unrelated single-screen platformer for the [Commodore 64](https://en.wikipedia.org/wiki/Commodore_64) home computer and the connection to the movie was loose, with your character not being any of the Goonies and the enemies being generic instead of the Fratellis.
 
