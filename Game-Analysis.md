@@ -14,7 +14,6 @@
 
 The Goonies is a 1986 platform game based on the film of the same name produced by Konami for the Family Computer in Japan. A platformer is a sub-genre of action video games in which the core objective is to move the player character between points in an environment. Additionaly, in this game the player has to find 3 keys and 1 Goonie in each level while defending himself from the multiple enemies with kicks, bombs and a slingshot. Moreover, there are many different mechanics that range from collecting diamonds to restore his life meter to full, to finding upgrades that protect him agains various hazards such as a firesuit or earmuffs.
 
-![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/dac6dd70-1d2c-4395-8891-f5739cf2e5bc)
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/6c2068a6-7d7a-4230-98a6-6847553ca294)
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/77c268cf-1929-4163-aa67-8e4cb7c8d134)
 
@@ -29,7 +28,6 @@ The Goonies II is considered an early example of a exploration platform game, wi
 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/b93843ee-b948-426e-997d-da77f31997eb)
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/bedc4a78-4d56-48bc-a36a-6edfa3ac8878)
-![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/92da9691-0c3d-4d5e-9efa-a6750b71641d)
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/03f97188-7ef1-489d-91e9-8916e0963db1)
 
 # Marketing positioning
