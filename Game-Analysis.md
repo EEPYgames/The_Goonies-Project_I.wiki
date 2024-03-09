@@ -10,7 +10,7 @@
 
 # Genre
 
-The Goonies is a 1986 platform game based on the film of the same name produced by Konami for the Family Computer in Japan. A platformer is a sub-genre of action video games in which the core objective is to move the player character between points in an environment. Additionaly, in this game the player has to find 3 keys and 1 Goonie in each level while defending himself from the multiple enemies with kicks, bombs and a slingshot. Moreover, there are many different mechanics that range from collecting diamonds to restore his life meter to full, to finding upgrades that protect him agains various hazards such as a firesuit or earmuffs.
+[The Goonies](https://en.wikipedia.org/wiki/The_Goonies_(MSX_video_game)) is a 1986 [platform game](https://en.wikipedia.org/wiki/Platformer) based on the film of the same name produced by [Konami](https://en.wikipedia.org/wiki/Konami) for the [Famicom](https://en.wikipedia.org/wiki/Nintendo_Entertainment_System) and [MSX](https://en.wikipedia.org/wiki/MSX) [home computer](https://en.wikipedia.org/wiki/Home_computer) in Japan. A [platformer](https://en.wikipedia.org/wiki/Platformer) is a sub-genre of [action video games](https://en.wikipedia.org/wiki/Action_game) in which the core objective is to move the player character between points in an environment. Additionaly, in this game the player has to find 3 keys and 1 Goonie in each level while defending himself from the multiple enemies with kicks, bombs and a slingshot. Moreover, there are many different mechanics that range from collecting diamonds to restore his life meter to full, to finding upgrades that protect him agains various hazards such as a firesuit or earmuffs.
 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/6c2068a6-7d7a-4230-98a6-6847553ca294)
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/77c268cf-1929-4163-aa67-8e4cb7c8d134)
@@ -19,10 +19,10 @@ _Screenshots of different sections of the game The Goonies_
 
 # Similar games
 
-* _**The Goonies II:**_
+* _**[The Goonies II:](https://en.wikipedia.org/wiki/The_Goonies_II)**_
 
 The Goonies II is an adventure platform video game developed and published by Konami for the Nintendo Entertainment System. It's a sequel to the video game "The Goonies".
-The Goonies II is considered an early example of a exploration platform game, with open level design similar to "Pitfall II: Lost Caverns" and "Castlevania II". The game features two modes of play: platform and first-person. Most of the game is played as the former as the player works through a non-linear map. The player moves Mikey to new areas of the map by ladders or doors that may act as warp zones. Several different types of zones are found in the game, each with distinct enemies, graphics and music.
+The Goonies II is considered an early example of a exploration platform game, with open level design similar to "[Pitfall II: Lost Caverns](https://en.wikipedia.org/wiki/Pitfall_II:_Lost_Caverns)" and "[Castlevania II: Simon's Quest](https://en.wikipedia.org/wiki/Castlevania_II:_Simon%27s_Quest)". The game features two modes of play: platform and first-person. Most of the game is played as the former as the player works through a non-linear map. The player moves Mikey to new areas of the map by ladders or doors that may act as warp zones. Several different types of zones are found in the game, each with distinct enemies, graphics and music.
 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/b93843ee-b948-426e-997d-da77f31997eb)
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/bedc4a78-4d56-48bc-a36a-6edfa3ac8878)
@@ -30,25 +30,25 @@ The Goonies II is considered an early example of a exploration platform game, wi
 
 _Screenshots of different sections of the game The Goonies II_
 
-* _**Chuckie Egg:**_
+* _**[Chuckie Egg:](https://en.wikipedia.org/wiki/Chuckie_Egg)**_
 
-Chuckie Egg is a video game released by A&F Software in 1983 initially for the ZX Spectrum, BBC Micro, and Dragon 32/64, and it was later addapted to many other computers and consoles.
+Chuckie Egg is a video game released by [A&F Software](https://www.mobygames.com/company/5326/af-software-ltd/) in 1983 initially for the [ZX Spectrum](https://en.wikipedia.org/wiki/ZX_Spectrum), [BBC Micro](https://en.wikipedia.org/wiki/BBC_Micro), and [Dragon 32/64](https://en.wikipedia.org/wiki/Dragon_32/64), and it was later addapted to many other computers and consoles.
 As Hen-House Harry, the player must collect the twelve eggs positioned in each level, before a countdown timer reaches zero. In addition there are piles of seed which may be collected to increase points and stop the countdown timer for a while, but will otherwise be eaten by hens that patrol the level, causing them to pause. If the player touches a hen or falls through a gap in the bottom of the level, they lose a life. You can complete the eigth levels multiple times, with additional enemies and dificulties.
 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/95a52a46-ba56-4beb-856e-36cddc4a48ec)
 
 _Screenshots of different sections of the game Chuckie Egg_
 
-* _**Popeye I & II:**_
+* _**[Popeye](https://en.wikipedia.org/wiki/Popeye_(video_game)) & [Popeye II](https://en.wikipedia.org/wiki/Popeye_2):**_
 
-Popeye is a 1982 platform game developed and released by Nintendo as an arcade video game. It is based on the comic strip of the same name created by E. C. Segar and licensed from King Features Syndicate.
-The object of the game is for Popeye the Sailor to collect a certain number of items dropped by Olive Oyl, depending on the level — 24 hearts, 16 musical notes, or 24 letters in the word "HELP" — while avoiding the Sea Hag, Brutus, and other dangers. The player can make Popeye walk back and forth and up and down stairs and ladders with a 4-way joystick. There is a punch button, but unlike similar games of the period, no jump button.
+Popeye is a 1982 platform game developed and released by [Nintendo](https://en.wikipedia.org/wiki/Nintendo) as an [arcade video game](https://en.wikipedia.org/wiki/Arcade_game). It is based on the comic strip of the same name created by [E. C. Segar](https://en.wikipedia.org/wiki/E._C._Segar) and licensed from [King Features Syndicate]( https://en.wikipedia.org/wiki/King_Features_Syndicate).
+The object of the game is for [Popeye the Sailor](https://en.wikipedia.org/wiki/Popeye) to collect a certain number of items dropped by [Olive Oyl](https://en.wikipedia.org/wiki/Olive_Oyl), depending on the level — 24 hearts, 16 musical notes, or 24 letters in the word "HELP" — while avoiding the [Sea Hag](https://en.wikipedia.org/wiki/Sea_Hag), [Brutus](https://en.wikipedia.org/wiki/Bluto), and other dangers. The player can make Popeye walk back and forth and up and down stairs and ladders with a 4-way joystick. There is a punch button, but unlike similar games of the period, no jump button.
 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/5db91963-2789-4997-ba5e-056140152756)
 
 _Screenshots of different sections of the game Popeye_
 
-Meanwhile Popeye II was developed by Copya System and published by Sigma Enterprises for the Game Boy as a sequel to Popeye.
+Meanwhile Popeye II was developed by Copya System and published by Sigma Enterprises for the [Game Boy](https://en.wikipedia.org/wiki/Game_Boy) as a sequel to Popeye.
 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/95aae62d-e66e-4fa6-8a49-892bb6379588)
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/2a51881d-26d6-4e40-88c2-f847a6ddfcde)
@@ -59,15 +59,15 @@ _Screenshots of different sections of the game Popeye II_
 
 * Other similar games:
 
-Spelunker | Drol | Jumpman Lives! | The Castle | Maniac Miner | Kangaroo | Magical Tree | Roc 'N Rope | Fast Eddie | The Jungle Book
+[Spelunker](https://en.wikipedia.org/wiki/Spelunker_(video_game)) | [Drol](https://en.wikipedia.org/wiki/Drol) | [Jumpman Lives!](https://en.wikipedia.org/wiki/List_of_minor_Apogee_Software_video_games#Jumpman_Lives!) | [The Castle](https://en.wikipedia.org/wiki/The_Castle_(video_game)) | [Maniac Miner](https://en.wikipedia.org/wiki/Manic_Miner) | [Kangaroo](https://en.wikipedia.org/wiki/Kangaroo_(video_game)) | [Magical Tree](https://en.wikipedia.org/wiki/Magical_Tree) | [Roc 'N Rope](https://en.wikipedia.org/wiki/Roc%27n_Rope) | [Fast Eddie](https://www.mobygames.com/game/22902/fast-eddie/) | [The Jungle Book](https://en.wikipedia.org/wiki/The_Jungle_Book_(video_game))
 
 # Technical profile
 
 We have used the techincal profile of the MSX for this part, even though there was another version of this video game created for the Nintendo Entertainment System.
 
-MSX was an 8-bit home computer standard released in the mid-1980s. It was created by Microsoft in collaboration with ASCII Corporation and quickly became a popular platform in Japan, Europe, and South America.
+MSX was an 8-bit home computer standard released in the mid-1980s. It was created by [Microsoft](https://en.wikipedia.org/wiki/Microsoft) in collaboration with [ASCII Corporation](https://en.wikipedia.org/wiki/ASCII_Corporation) and quickly became a popular platform in Japan, Europe, and South America.
 
-* _**CPU:**_ The MSX standard primarily used the 8-bit Zilog Z80 CPU at a clock speed of 3.58 MHz.
+* _**CPU:**_ The MSX standard primarily used the 8-bit [Zilog Z80](https://en.wikipedia.org/wiki/Zilog_Z80) CPU at a clock speed of 3.58 MHz.
 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/167eb6a9-c66a-45fa-bdfe-7cd5877d7fa6)
 
