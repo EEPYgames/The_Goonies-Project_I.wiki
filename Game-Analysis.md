@@ -75,33 +75,33 @@ _Zilog Z80 CPU_
 
 * _**Memory:**_ Standard MSX machines came with a base memory range of 8 KB to 64 KB of RAM, but with memory expansions like a slot system allowed you to add more RAM, but the Z80 processor could only directly address 64KB at a time. Special techniques like memory banking were used to access larger amounts of memory.
 
-* _**Storage:**_ The storage capacity of MSX machines wasn't directly tied to the RAM, but rather relied on external storage options like cartridges (it had two catridges slots), floppy disk drives with capacities of 360 KB or 720 KB, or hard drives on later models.
+* _**Storage:**_ The storage capacity of MSX machines wasn't directly tied to the RAM, but rather relied on external storage options like cartridges, floppy disk drives with capacities of 360 KB or 720 KB, or hard drives on later models.
 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/c92e4eac-584d-42b5-91a0-8aaf5e0ed1dd)
 
 _Different game cartridges_
 
-* _**Sound:**_ The standard MSX sound chip was the General Instrument AY-3-8910, also known as a Programmable Sound Generator (PSG), but there were many expansions like the MSX-AUDIO, which was a standard for cartridges containing Yamaha FM synthesizer chips, like the Y8950. These offered richer and more complex sound capabilities compared to the base PSG chip.
+* _**Sound:**_ The standard MSX sound chip was the [General Instrument AY-3-8910](https://en.wikipedia.org/wiki/General_Instrument_AY-3-8910), also known as a Programmable Sound Generator (PSG), but there were many expansions like the MSX-AUDIO, which was a standard for cartridges containing Yamaha FM synthesizer chips, like the [Y8950](https://en.wikipedia.org/wiki/Yamaha_Y8950). These offered richer and more complex sound capabilities compared to the base PSG chip.
 
-* _**Display:**_ The first MSX computers, which fell under the MSX1 standard, primarily used the Texas Instruments TMS9918A Video Display Processor (VDP). This VDP offered several video modes, but the most common characteristics were displayed text and graphics in a format with 256 horizontal pixels and 192 vertical pixels and a maximum of 16 colors on the screen at a time, although there was a wider selection of colors available (64) from which these 16 could be chosen.
+* _**Display:**_ The first MSX computers, which fell under the MSX1 standard, primarily used the Texas Instruments [TMS9918A](https://en.wikipedia.org/wiki/TMS9918) Video Display Processor (VDP). This VDP offered several video modes, but the most common characteristics were displayed text and graphics in a format with 256 horizontal pixels and 192 vertical pixels and a maximum of 16 colors on the screen at a time, although there was a wider selection of colors available (64) from which these 16 could be chosen.
 
-There wasn't a strict limit on the number of sprites the first MSX (MSX1) could draw per scanline due to limitations in the hardware and how it handled sprites, plus they were drawn horizontaly left to right. It depended on the complexity and positioning of the sprites being drawn at that moment. In theory, you could potentially fit all 32 sprites on a scanline if they were very simple and positioned close together. However, in practice, achieving this would be challenging and likely result in visual glitches due to the limited drawing time.
+There wasn't a strict limit on the number of sprites the first MSX could draw per [scanline](https://en.wikipedia.org/wiki/Scan_line) due to limitations in the hardware and how it handled sprites, plus they were drawn horizontaly left to right. It depended on the complexity and positioning of the sprites being drawn at that moment. In theory, you could potentially fit all 32 sprites on a scanline if they were very simple and positioned close together. However, in practice, achieving this would be challenging and likely result in visual glitches due to the limited drawing time.
 
-* _**Original resolution:**_ The original resolution of the first MSX (MSX1) was 256 x 192 pixels. This means the display could show a grid of 256 horizontal dots (pixels) and 192 vertical dots.
+* _**Original resolution:**_ The original resolution of the first MSX was 256 x 192 pixels. This means the display could show a grid of 256 horizontal dots and 192 vertical dots.
 
 * _**Colors:**_ 16 could be seen on the screen at once, but there was a bigger selection of colors that went up to 64 different colors.
 
-* _**Aspect Ratio:**_ Due to the way the TMS9918A VDP and early CRT televisions functioned, the pixels weren't perfect squares. They were likely slightly wider than tall, with estimates suggesting a ratio of 7:5 or close to 1.4:1, which lead to CRT televisions often overscanning the image, meaning they displayed a slightly larger picture than the actual number of pixels sent by the console, therefore distorting the images, but as video games and applications were designed for the way they appeared on TVs, which often meant a slightly stretched image, most users wouldn't have noticed or cared about the exact pixel ratio back then.
+* _**Aspect Ratio:**_ Due to the way the TMS9918A VDP and early [CRT televisions](https://en.wikipedia.org/wiki/Television_set) functioned, the pixels weren't perfect squares. They were likely slightly wider than tall, with estimates suggesting a ratio of 7:5 or close to 1.4:1, which lead to CRT televisions often overscanning the image, meaning they displayed a slightly larger picture than the actual number of pixels sent by the console, therefore distorting the images, but as video games and applications were designed for the way they appeared on TVs, which often meant a slightly stretched image, most users wouldn't have noticed or cared about the exact pixel ratio back then.
 
-* _**Frames per second:**_ The first MSX standard didn't have a fixed frame rate due to hardware limitations like the processing speed, video mode, software programming, ... and also because back then, frame rate wasn't a primary concern for developers compared to functionality and gameplay. Estimates suggest the range could be anywhere from 20 FPS to 60 FPS, but it's important to remember this is a rough estimate and could be even lower for complex games or higher for simpler ones.
+* _**Frames per second:**_ The first MSX standard didn't have a fixed [frame rate](https://en.wikipedia.org/wiki/Frame_rate) due to hardware limitations like the processing speed, video mode, software programming, ... and also because back then, frame rate wasn't a primary concern for developers compared to functionality and gameplay. Estimates suggest the range could be anywhere from 20 FPS to 60 FPS, but it's important to remember this is a rough estimate and could be even lower for complex games or higher for simpler ones.
 
-* _**Power:**_ power supply specifications say that early MSX computers typically came with external power supplies rated around 12V DC and 1A to 2A. This translates to a power draw of 12W to 24W.
+* _**Power:**_ Power supply specifications say that early MSX computers typically came with external power supplies rated around 12V DC and 1A to 2A. This translates to a power draw of 12W to 24W.
 
 * _**Maximum sprites simultaneously on screen:**_ 32 sprites (if they were very simple) and maximum 4 per horizontal line, but realistically expecting to see the full 32 sprites consistently on every scanline in an MSX1 game is very unlikely.
 
 * _**Sprite size:**_ Even though the real minimum was 1x1, this was highly impractical, so 2x2 was the minimum usable size for a sprite and 8x16 was the maximum.
 
-* _**Dimensions:**_ Unfortunately, there wasn't a single standardized size for the first MSX computers (MSX1) because they were manufactured by various companies. However, here's a general idea of their dimensions:
+* _**Dimensions:**_ Unfortunately, there wasn't a single standardized size for the first MSX computers because they were manufactured by various companies. However, here's a general idea of their dimensions:
 
 * * Width: 30 cm - 40 cm
 * * Depth: 15 cm - 25 cm
@@ -111,21 +111,21 @@ There wasn't a strict limit on the number of sprites the first MSX (MSX1) could 
 
 _One of the many models of the MSX home computer_
 
-* _**Programming:**_ MSX BASIC programming language.
+* _**Programming:**_ [MSX BASIC](https://en.wikipedia.org/wiki/MSX_BASIC) programming language.
 
-* _**Operating system:**_ MSX-DOS operating system.
+* _**Operating system:**_ [MSX-DOS](https://en.wikipedia.org/wiki/MSX-DOS) operating system.
 
-* _**Video output:**_ It could be composite, RGB, or S-video.
+* _**Video output:**_ It could be [composite](https://en.wikipedia.org/wiki/Composite_video), [RGB](https://en.wikipedia.org/wiki/RGB_color_model), or [S-video](https://en.wikipedia.org/wiki/S-Video).
 
 # History
 
-The Goonies video game has a bit of a complex history, with multiple versions released on different platforms, the first one being released in 1985 by Datasoft to coincide with the popularity of the movie. It was an unrelated single-screen platformer for the Commodore 64 home computer and the connection to the movie was loose, with your character not being any of the Goonies and the enemies being generic instead of the Fratellis.
+[The Goonies](https://en.wikipedia.org/wiki/The_Goonies_(1985_video_game)) video game has a bit of a complex history, with multiple versions released on different platforms, the first one being released in 1985 by [Datasoft](https://en.wikipedia.org/wiki/Datasoft) to coincide with the popularity of the movie. It was an unrelated single-screen platformer for the [Commodore 64](https://en.wikipedia.org/wiki/Commodore_64) home computer and the connection to the movie was loose, with your character not being any of the Goonies and the enemies being generic instead of the Fratellis.
 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/8bb41273-aed3-4b16-bca0-2f697163f901)
 
 _Datasoft's logo_
 
-In 1986, Konami developed this arcade game titled "Vs. The Goonies." It was a strange and confusing entry, featuring a two-player cooperative format where you played as Mikey and captured Goonies instead of rescuing them. The enemies were oddly dressed figures resembling the Blues Brothers instead of the Fratellis. This version never received a home console release in North America, likely due to its unconventional gameplay and thematic disconnect from the movie.
+In 1986, Konami developed this arcade game titled "[Vs. The Goonies.](https://indiegamerchick.com/2023/02/08/vs-the-goonies-1986-arcade-game-review/)" It was a strange and confusing entry, featuring a two-player cooperative format where you played as Mikey and captured Goonies instead of rescuing them. The enemies were oddly dressed figures resembling the Blues Brothers instead of the Fratellis. This version never received a home console release in North America, likely due to its unconventional gameplay and thematic disconnect from the movie.
 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/eab6ea29-e7d6-4a85-b7b0-5357f1d60f81)
 
