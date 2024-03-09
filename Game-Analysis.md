@@ -103,9 +103,9 @@ There wasn't a strict limit on the number of sprites the first MSX could draw pe
 
 * _**Dimensions:**_ Unfortunately, there wasn't a single standardized size for the first MSX computers because they were manufactured by various companies. However, here's a general idea of their dimensions:
 
-* * Width: 30 cm - 40 cm
-* * Depth: 15 cm - 25 cm
-* * Height: 5 cm - 10 cm
+   * Width: 30 cm - 40 cm
+   * Depth: 15 cm - 25 cm
+   * Height: 5 cm - 10 cm
 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/093c35f3-1cca-4f51-b904-8bd09657b19d)
 
