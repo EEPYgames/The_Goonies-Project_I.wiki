@@ -8,7 +8,7 @@
 
 | Level         | Music                                                                                                             | Screenshot |
 | ------------- | -------------                                                                                                     | ---------- |
-| Title Screen Sequence| [Title](https://github.com/EEPYgames/The_Goonies-Project_I/blob/main/GooniesMusic/01_-_Goonies_-_MSX_-_Title.ogg) |            |
+| Title Screen Sequence & Sequences at the end of a level| [Title](https://github.com/EEPYgames/The_Goonies-Project_I/blob/main/GooniesMusic/01_-_Goonies_-_MSX_-_Title.ogg) |            |
 |               |[The Goonies 'R' Good Enough](https://github.com/EEPYgames/The_Goonies-Project_I/blob/main/GooniesMusic/02_-_Goonies_-_MSX_-_The_Goonies_'R'_Good_Enough.ogg)                                                                                                   |            |
 |               |[The Goonies 'R' Good Enough (Alternate)](https://github.com/EEPYgames/The_Goonies-Project_I/blob/main/GooniesMusic/03_-_Goonies_-_MSX_-_The_Goonies_'R'_Good_Enough_(Alternate).ogg)                                                                                       |            |
 |               |[Stage Music](https://github.com/EEPYgames/The_Goonies-Project_I/blob/main/GooniesMusic/04_-_Goonies_-_MSX_-_Stage_Music.ogg)                                                                                                                                             |            |
