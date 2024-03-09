@@ -75,3 +75,8 @@ Here we can see the sequences used at the beginning of the game and between leve
 
 
 # Level Art
+
+There is not a background itself for each level or stage as the game is made using tile maps. However we were able to find the maps of all the levels/stages of the game as seen in the image below.
+
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/5f95c5cd-4520-4eb4-9887-e62af737ae05)
+
