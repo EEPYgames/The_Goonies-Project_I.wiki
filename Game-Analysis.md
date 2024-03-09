@@ -1,28 +1,36 @@
 ## INDEX
 
-- Genre
+- [Genre](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Game-Analysis/_edit#Genre)
 
-- Similar games
+- [Similar games](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Game-Analysis/_edit#Similar-games)
 
-- Marketing positioning
+- [Marketing positioning](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Game-Analysis/_edit#Marketing-positioning)
 
-- Technical profile
+- [Technical profile](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Game-Analysis/_edit#Technical-profile)
 
-- History
+- [History](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Game-Analysis/_edit#History)
 
 # Genre
 
-The Goonies is a 1986 platform game based on the film of the same name produced by Konami for the Family Computer in Japan. It was later re-released in Disk System format in 1988. While the game was never officially sold in North America, an arcade port was released for the Vs. System under the title Vs. The Goonies. A sequel was released titled The Goonies II, which saw a worldwide retail release.
+The Goonies is a 1986 platform game based on the film of the same name produced by Konami for the Family Computer in Japan. A platformer is a sub-genre of action video games in which the core objective is to move the player character between points in an environment. Additionaly, in this game the player has to find 3 keys and 1 Goonie in each level while defending himself from the multiple enemies with kicks, bombs and a slingshot. Moreover, there are many different mechanics that range from collecting diamonds to restore his life meter to full, to finding upgrades that protect him agains various hazards such as a firesuit or earmuffs.
 
-The player controls Mikey. Mikey defends himself with a kick, bombs, and a slingshot. Mikey can find diamonds, restoring his life meter to full if he collects eight. He can also find upgrades that protect him against various hazards such as a firesuit that protects against flames and a set of earmuffs that protect against the music notes cast out by one of the Fratelli brothers.
-
-The game roughly follows the film, with stages resembling the restaurant, caverns and a pirate ship. The game also recreates one scene from the film where the Goonies are on a beach watching The Inferno ship sail away. Throughout the journey, Mikey has to find three keys and one Goonie for each level. He does so by using bombs to blow open the doors concealing them. Mikey can advance to next level after finding the three keys, but in order to really 'finish' the game, Mikey must also free all the Goonies to access the game's final level (The Pirate Ship). Otherwise, the game will restart from the first level.
-
- An army of rats patrol the stages frequently. There are three kinds of Rats — a red one, a yellow one and a white one. The red one needs one hit of kick/slingshot attempt, while the yellow one needs two and the white one is the same as the red one but drops a cross granting temporary invincibility. Jake Fratelli makes an appearance and attempts to attack Mikey by shooting at him and spreading music notes at him. Jake Fratelli cannot be killed, even by bombs; he can only be stunned. After a while, he will get up and continue chasing the player (if still on screen). However, if he is stunned while jumping over a pit, he will fall into it.
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/dac6dd70-1d2c-4395-8891-f5739cf2e5bc)
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/6c2068a6-7d7a-4230-98a6-6847553ca294)
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/77c268cf-1929-4163-aa67-8e4cb7c8d134)
 
 # Similar games
 
 The Goonies II | Mountain King | Chuckie Egg | Spelunker | Popeye | Drol | Jumpman Lives! | The Castle | Maniac Miner | Kangaroo | Popeye 2 | Magical Tree | Roc 'N Rope | Fast Eddie | The Jungle Book |
+
+- The Goonies II:
+
+The Goonies II is an adventure platform video game developed and published by Konami for the Nintendo Entertainment System. It's a sequel to the video game "The Goonies".
+The Goonies II is considered an early example of a exploration platform game, with open level design similar to Pitfall II: Lost Caverns and Castlevania II. The game features two modes of play: platform and first-person. Most of the game is played as the former as the player works through a non-linear map. The player moves Mikey to new areas of the map by ladders or doors that may act as warp zones. Several different types of zones are found in the game, each with distinct enemies, graphics and music.
+
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/b93843ee-b948-426e-997d-da77f31997eb)
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/bedc4a78-4d56-48bc-a36a-6edfa3ac8878)
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/92da9691-0c3d-4d5e-9efa-a6750b71641d)
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/03f97188-7ef1-489d-91e9-8916e0963db1)
 
 # Marketing positioning
 
