@@ -1,6 +1,10 @@
-* [Home](https://github.com/EEPYgames/The_Goonies-Project_I/wiki)
+1. [Home](https://github.com/EEPYgames/The_Goonies-Project_I/wiki)
+* EEPY Games Project I: The Goonies
+   * Our team
+      * Team members
+* The Goonies
 
-* [General Analysis](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Game-Analysis)
+2. [General Analysis](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Game-Analysis)
 
 * [Design](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design)
 
