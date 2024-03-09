@@ -13,6 +13,11 @@ Specifically the pixel art subcategory the game uses is 8 bit pixel art, which w
 
 ## Covers
 
+The following image shows the cover used for The Goonies (MSX), both the front and the back.
+
+![cbf7b927](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/34cf8649-e747-4121-8d8b-5cf06e531ae3)
+
+
 ## Manual
 
 ##
