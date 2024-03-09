@@ -45,4 +45,10 @@ In the Characters and attacks category you can find the sprites and animations o
 
 [Click Here](https://github.com/EEPYgames/The_Goonies-Project_I/tree/main/Characters%20and%20Attacks) to see the sprites of the Characters and their attacks
 
+- Objects
+
+Here we can find pick-up objects and other objects that are found in the game which are not included in the tile map.
+
+[Click Here](https://github.com/EEPYgames/The_Goonies-Project_I/tree/main/Objects) to see the sprites of the objects that appear in the game.
+
 # Level Art
