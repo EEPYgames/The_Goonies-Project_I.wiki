@@ -5,13 +5,29 @@
 * The Goonies
 
 2. [General Analysis](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Game-Analysis)
+* Genre
+* Similar games
+* Technical profile
+* History of the game
 
-* [Design](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design)
+3. [Design](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design)
 
-* [UI](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/UI)
 
-* [Audio](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Audio)
+4. [UI](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/UI)
 
-* [Art](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Art)
+5. [Audio](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Audio)
+* In-game music
+* FX
 
-* [EXTERNAL LINKS](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/EXTERNAL-LINKS)
+6. [Art](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Art)
+* Mood analysis & Concept art
+   * Covers
+   * Manual
+* Sprites
+   * Characters and attacks
+   * Objects
+   * UI
+   *Tile maps
+   * Sequences
+
+7. [EXTERNAL LINKS](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/EXTERNAL-LINKS)
