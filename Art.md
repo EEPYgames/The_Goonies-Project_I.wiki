@@ -5,6 +5,11 @@
    * [Manual](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Art#Manual)
 
 *  [Sprites](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Art#Sprites)
+   * [Characters and attacks](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Art#Characters-and-attacks)
+   * [Objects](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Art#Objects)
+   * [UI](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Art#UI)
+   * [Tile maps](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Art#Tile-maps)
+   * [Sequences](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Art#Sequences)
 
 *  [Level art](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Art#Level-art)
 
@@ -13,7 +18,7 @@
 The art style used throughout the game is pixel art, both in the animated sequences and in the playable game itself.
 Specifically the pixel art subcategory the game uses is 8 bit pixel art, which was used in almost all games between the years 1983 and 1987 (The Goonies for MSX was launched in 1986).
 
-The different stages of the game were heavily inspired by the original movie, such as the pirate 
+The different stages of the game were heavily inspired by many scenes in the original movie, such as the restaurant, caverns and a pirate ship. The game also recreates one scene from the film where the Goonies are on a beach watching The Inferno ship sail away.
 
 ## Covers
 
@@ -37,43 +42,38 @@ The game included a manual which explained how to play, the characters and the c
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/cbcb2ffb-7b2f-42d7-9514-f549ac792ccc)
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/e8779c5b-de23-4573-aa6c-5a5f788e8dce)
 
-
-
-
-##
-
 # Sprites
 
 In order to obtain the sprites, we found a big disordered sprite sheet of the game on the internet.
 We then removed the background using Adobe Photoshop and organized the sprites into different sprite sheets for each element or related elements.
 
-- Characters and attacks
+## Characters and attacks
 
-In the Characters and attacks category you can find the sprites and animations of the player, enemies and other characters that appear in the playable part of the game with their respective attacks or effects.
+In the **_Characters and attacks_** category you can find the sprites and animations of the player, enemies and other characters that appear in the playable part of the game with their respective attacks or effects.
 
 [Click Here](https://github.com/EEPYgames/The_Goonies-Project_I/tree/main/Characters%20and%20Attacks) to see the sprites of the Characters and their attacks
 
-- Objects
+## Objects
 
-Here we can find pick-up objects and other objects that are found in the game which are not included in the tile map.
+Here we can find pick-up **_objects_** and other objects that are found in the game which are not included in the tile map.
 
 [Click Here](https://github.com/EEPYgames/The_Goonies-Project_I/tree/main/Objects) to see the sprites of the objects that appear in the game.
 
-- UI
+## UI
 
-In the UI section we can find the Title Screen, the fonts used, Items and other UI elements.
+In the **_UI_** section we can find the Title Screen, the fonts used, Items and other UI elements.
 
 [Click Here](https://github.com/EEPYgames/The_Goonies-Project_I/tree/main/UI) to see the UI elements.
 
-- Tile Maps
+## Tile maps
 
-Here we can see the tile maps which were used to make the levels.
+Here we can see the **_tile maps_** which were used to make the levels.
 
 [Click Here](https://github.com/EEPYgames/The_Goonies-Project_I/tree/main/Tilemaps) to see the tile maps.
 
-- Sequences
+## Sequences
 
-Here we can see the sequences used at the beginning of the game and between levels.
+Here we can see the **_sequences_** used at the beginning of the game and between levels.
 
 [Click Here](https://github.com/EEPYgames/The_Goonies-Project_I/tree/main/Sequences) to see the animations used to make the sequences.
 
