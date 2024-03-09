@@ -4,8 +4,6 @@
 
 - [Similar games](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Game-Analysis/_edit#Similar-games)
 
-- [Marketing positioning](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Game-Analysis/_edit#Marketing-positioning)
-
 - [Technical profile](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Game-Analysis/_edit#Technical-profile)
 
 - [History](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Game-Analysis/_edit#History)
@@ -18,8 +16,6 @@ The Goonies is a 1986 platform game based on the film of the same name produced 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/77c268cf-1929-4163-aa67-8e4cb7c8d134)
 
 # Similar games
-
-Spelunker | Popeye | Drol | Jumpman Lives! | The Castle | Maniac Miner | Kangaroo | Popeye 2 | Magical Tree | Roc 'N Rope | Fast Eddie | The Jungle Book
 
 - The Goonies II:
 
@@ -51,14 +47,53 @@ Meanwhile Popeye II was developed by Copya System and published by Sigma Enterpr
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/31d51b5c-83c1-4813-9e3c-32d96333c29e)
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/e586d6f0-e6a2-4b52-a4df-8f229f30e91c)
 
+- Other similar games:
 
-# Marketing positioning
-
-
+Spelunker | Drol | Jumpman Lives! | The Castle | Maniac Miner | Kangaroo | Magical Tree | Roc 'N Rope | Fast Eddie | The Jungle Book
 
 # Technical profile
 
-This ver­sion of The Goonies was de­sig­ned for the Nin­ten­do En­ter­tai­nment Sys­tem (NES), which was an eight-bit vi­deo ga­me con­so­le ma­nu­fac­tu­red by Nin­ten­do in the years 1983 - 2003. In that time, it was the best-sel­ling vi­deo ga­me con­so­le for which mo­re than 700 li­cen­sed ga­mes and a num­ber of non-li­cen­sed ga­mes we­re cre­a­ted. World­wi­de, ap­pro­xi­ma­te­ly 62 mil­lion units of this con­so­le we­re sold at ap­pro­xi­ma­te­ly pri­ce $100 per unit.
+We have used the techincal profile of the MSX for this part, even though there was another version of this video game created for the Nintendo Entertainment System.
+
+MSX was an 8-bit home computer standard released in the mid-1980s. It was created by Microsoft in collaboration with ASCII Corporation and quickly became a popular platform in Japan, Europe, and South America.
+
+- CPU: The MSX standard primarily used the 8-bit Zilog Z80 CPU at a clock speed of 3.58 MHz.
+
+- Memory: Standard MSX machines came with a base memory range of 8 KB to 64 KB of RAM, but with memory expansions like a slot system allowed you to add more RAM, but the Z80 processor could only directly address 64KB at a time. Special techniques like memory banking were used to access larger amounts of memory.
+
+- Storage: The storage capacity of MSX machines wasn't directly tied to the RAM, but rather relied on external storage options like cartridges (it had two catridges slots), floppy disk drives with capacities of 360 KB or 720 KB, or hard drives on later models.
+
+- Sound: The standard MSX sound chip was the General Instrument AY-3-8910, also known as a Programmable Sound Generator (PSG), but there were many expansions like the MSX-AUDIO, which was a standard for cartridges containing Yamaha FM synthesizer chips, like the Y8950. These offered richer and more complex sound capabilities compared to the base PSG chip.
+
+- Display: The first MSX computers, which fell under the MSX1 standard, primarily used the Texas Instruments TMS9918A Video Display Processor (VDP). This VDP offered several video modes, but the most common characteristics were displayed text and graphics in a format with 256 horizontal pixels and 192 vertical pixels and a maximum of 16 colors on the screen at a time, although there was a wider selection of colors available (64) from which these 16 could be chosen.
+
+There wasn't a strict limit on the number of sprites the first MSX (MSX1) could draw per scanline due to limitations in the hardware and how it handled sprites, plus they were drawn horizontaly left to right. It depended on the complexity and positioning of the sprites being drawn at that moment. In theory, you could potentially fit all 32 sprites on a scanline if they were very simple and positioned close together. However, in practice, achieving this would be challenging and likely result in visual glitches due to the limited drawing time.
+
+- Original resolution: The original resolution of the first MSX (MSX1) was 256 x 192 pixels. This means the display could show a grid of 256 horizontal dots (pixels) and 192 vertical dots.
+
+- Colors: 16 could be seen on the screen at once, but there was a bigger selection of colors that went up to 64 different colors.
+
+- Aspect Ratio: Due to the way the TMS9918A VDP and early CRT televisions functioned, the pixels weren't perfect squares. They were likely slightly wider than tall, with estimates suggesting a ratio of 7:5 or close to 1.4:1, which lead to CRT televisions often overscanning the image, meaning they displayed a slightly larger picture than the actual number of pixels sent by the console, therefore distorting the images, but as video games and applications were designed for the way they appeared on TVs, which often meant a slightly stretched image, most users wouldn't have noticed or cared about the exact pixel ratio back then.
+
+- Frames per second: The first MSX standard didn't have a fixed frame rate due to hardware limitations like the processing speed, video mode, software programming, ... and also because back then, frame rate wasn't a primary concern for developers compared to functionality and gameplay. Estimates suggest the range could be anywhere from 20 FPS to 60 FPS, but it's important to remember this is a rough estimate and could be even lower for complex games or higher for simpler ones.
+
+- Power: power supply specifications say that early MSX computers typically came with external power supplies rated around 12V DC and 1A to 2A. This translates to a power draw of 12W to 24W.
+
+- Maximum sprites simultaneously on screen: 32 sprites (if they were very simple) and maximum 4 per horizontal line, but realistically expecting to see the full 32 sprites consistently on every scanline in an MSX1 game is very unlikely.
+
+- Sprite size: Even though the real minimum was 1x1, this was highly impractical, so 2x2 was the minimum usable size for a sprite and 8x16 was the maximum.
+
+- Dimensions: Unfortunately, there wasn't a single standardized size for the first MSX computers (MSX1) because they were manufactured by various companies. However, here's a general idea of their dimensions:
+
+* * Width: 30 cm - 40 cm
+* * Depth: 15 cm - 25 cm
+* * Height: 5 cm - 10 cm
+
+- Programming: MSX BASIC programming language.
+
+- Operating system: MSX-DOS operating system.
+
+- Video output: It could be composite, RGB, or S-video.
 
 # History
 
