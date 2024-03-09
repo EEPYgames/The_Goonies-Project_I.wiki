@@ -1,1 +1,1 @@
-💛
+We don't own any of the information or images of this wiki. The Goonies and all of the content used for the wiki is a property of Konami. Every piece of content is used and can be used by anyone for non-commercial projects.
