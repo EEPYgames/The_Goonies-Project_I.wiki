@@ -21,14 +21,14 @@
 * FX
 
 6. [Art](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Art)
-* Mood analysis & Concept art
-   * Covers
-   * Manual
-* Sprites
-   * Characters and attacks
-   * Objects
-   * UI
-   *Tile maps
-   * Sequences
+* [Mood analysis & Concept art](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Art#Mood-analysis-&-Concept-art)
+   * [Covers](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Art#Covers)
+   * [Manual](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Art#Manual)
+* [Sprites](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Art#Sprites)
+   * [Characters and attacks](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Art#Characters-and-attacks)
+   * [Objects](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Art#Objects)
+   * [UI](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Art#UI)
+   * [Tile maps](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Art#Tile-maps)
+   * [Sequences](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Art#Sequences)
 
 7. [EXTERNAL LINKS](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/EXTERNAL-LINKS)
