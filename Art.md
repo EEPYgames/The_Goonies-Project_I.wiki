@@ -2,7 +2,7 @@
 
 *  [Mood analysis & Concept art](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Art#Mood-analysis-&-Concept-art)
 * * [Covers](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Art#Covers)
-* * Manuals
+* * [Manual](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Art#Manual)
 
 *  [Sprites](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Art#Sprites)
 
