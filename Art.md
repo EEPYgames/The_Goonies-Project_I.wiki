@@ -2,7 +2,7 @@
 
 - [Mood analysis & Concept art](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Art#Mood-analysis-&-Concept-art)
 
-- Sprites
+- [Sprites](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Art#Sprites)
 
 - Level Art
 
