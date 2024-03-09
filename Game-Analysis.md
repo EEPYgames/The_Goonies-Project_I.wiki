@@ -109,6 +109,10 @@ The Goonies video game has a bit of a complex history, with multiple versions re
 
 In 1986, Konami developed this arcade game titled "Vs. The Goonies." It was a strange and confusing entry, featuring a two-player cooperative format where you played as Mikey and captured Goonies instead of rescuing them. The enemies were oddly dressed figures resembling the Blues Brothers instead of the Fratellis. This version never received a home console release in North America, likely due to its unconventional gameplay and thematic disconnect from the movie.
 
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/eab6ea29-e7d6-4a85-b7b0-5357f1d60f81)
+
 In 1986, Konami also developed and released the most well-known "The Goonies" video game for the Famicom alongside the MSX version. Unlike the previous entries, it offered a more faithful adaptation of the movie's story and characters. You played as Mikey, exploring intricate levels, solving puzzles, and rescuing your captured Goonie friends. This version eventually received a localized release for the NES in North America and Europe in 1987. It became a popular title, remembered for its challenging gameplay and exploration elements.
+
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/73efb043-24b4-4c34-b7b6-acdc20020be1)
 
 And finally a year later, in 1987, building on the success of the first NES game, Konami released "The Goonies II" in 1987 for the Famicom (NES) in Japan. This was a sequel with a completely original story not based on the movie. It featured Mikey venturing back into the underground world to find a lost treasure. While not as iconic as the first game, "The Goonies II" offered more action-oriented gameplay and received a localized NES release in North America and Europe later in 1987.
