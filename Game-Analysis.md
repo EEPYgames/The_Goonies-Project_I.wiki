@@ -59,11 +59,13 @@ MSX was an 8-bit home computer standard released in the mid-1980s. It was create
 
 * _**CPU:**_ The MSX standard primarily used the 8-bit Zilog Z80 CPU at a clock speed of 3.58 MHz.
 
-![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/b19aa62f-f231-4bb2-bc60-d9da916ccd21)
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/167eb6a9-c66a-45fa-bdfe-7cd5877d7fa6)
 
 * _**Memory:**_ Standard MSX machines came with a base memory range of 8 KB to 64 KB of RAM, but with memory expansions like a slot system allowed you to add more RAM, but the Z80 processor could only directly address 64KB at a time. Special techniques like memory banking were used to access larger amounts of memory.
 
 * _**Storage:**_ The storage capacity of MSX machines wasn't directly tied to the RAM, but rather relied on external storage options like cartridges (it had two catridges slots), floppy disk drives with capacities of 360 KB or 720 KB, or hard drives on later models.
+
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/c92e4eac-584d-42b5-91a0-8aaf5e0ed1dd)
 
 * _**Sound:**_ The standard MSX sound chip was the General Instrument AY-3-8910, also known as a Programmable Sound Generator (PSG), but there were many expansions like the MSX-AUDIO, which was a standard for cartridges containing Yamaha FM synthesizer chips, like the Y8950. These offered richer and more complex sound capabilities compared to the base PSG chip.
 
