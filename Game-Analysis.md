@@ -1,12 +1,12 @@
 ## INDEX
 
-- [Genre](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Game-Analysis/_edit#Genre)
+* [Genre](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Game-Analysis/_edit#Genre)
 
-- [Similar games](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Game-Analysis/_edit#Similar-games)
+* [Similar games](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Game-Analysis/_edit#Similar-games)
 
-- [Technical profile](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Game-Analysis/_edit#Technical-profile)
+* [Technical profile](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Game-Analysis/_edit#Technical-profile)
 
-- [History](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Game-Analysis/_edit#History)
+* [History](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Game-Analysis/_edit#History)
 
 # Genre
 
@@ -17,7 +17,7 @@ The Goonies is a 1986 platform game based on the film of the same name produced 
 
 # Similar games
 
-- The Goonies II:
+* _**The Goonies II:**_
 
 The Goonies II is an adventure platform video game developed and published by Konami for the Nintendo Entertainment System. It's a sequel to the video game The Goonies.
 The Goonies II is considered an early example of a exploration platform game, with open level design similar to Pitfall II: Lost Caverns and Castlevania II. The game features two modes of play: platform and first-person. Most of the game is played as the former as the player works through a non-linear map. The player moves Mikey to new areas of the map by ladders or doors that may act as warp zones. Several different types of zones are found in the game, each with distinct enemies, graphics and music.
@@ -26,14 +26,14 @@ The Goonies II is considered an early example of a exploration platform game, wi
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/bedc4a78-4d56-48bc-a36a-6edfa3ac8878)
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/03f97188-7ef1-489d-91e9-8916e0963db1)
 
-- Chuckie Egg:
+* _**Chuckie Egg:**_
 
 Chuckie Egg is a video game released by A&F Software in 1983 initially for the ZX Spectrum, BBC Micro, and Dragon 32/64, and it was later addapted to many other computers and consoles.
 As Hen-House Harry, the player must collect the twelve eggs positioned in each level, before a countdown timer reaches zero. In addition there are piles of seed which may be collected to increase points and stop the countdown timer for a while, but will otherwise be eaten by hens that patrol the level, causing them to pause. If the player touches a hen or falls through a gap in the bottom of the level, they lose a life. You can complete the eigth levels multiple times, with additional enemies and dificulties.
 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/95a52a46-ba56-4beb-856e-36cddc4a48ec)
 
-- Popeye I & II:
+* _**Popeye I & II:**_
 
 Popeye is a 1982 platform game developed and released by Nintendo as an arcade video game. It is based on the comic strip of the same name created by E. C. Segar and licensed from King Features Syndicate.
 The object of the game is for Popeye the Sailor to collect a certain number of items dropped by Olive Oyl, depending on the level — 24 hearts, 16 musical notes, or 24 letters in the word "HELP" — while avoiding the Sea Hag, Brutus, and other dangers. The player can make Popeye walk back and forth and up and down stairs and ladders with a 4-way joystick. There is a punch button, but unlike similar games of the period, no jump button.
@@ -47,7 +47,7 @@ Meanwhile Popeye II was developed by Copya System and published by Sigma Enterpr
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/31d51b5c-83c1-4813-9e3c-32d96333c29e)
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/e586d6f0-e6a2-4b52-a4df-8f229f30e91c)
 
-- Other similar games:
+* Other similar games:
 
 Spelunker | Drol | Jumpman Lives! | The Castle | Maniac Miner | Kangaroo | Magical Tree | Roc 'N Rope | Fast Eddie | The Jungle Book
 
@@ -57,44 +57,50 @@ We have used the techincal profile of the MSX for this part, even though there w
 
 MSX was an 8-bit home computer standard released in the mid-1980s. It was created by Microsoft in collaboration with ASCII Corporation and quickly became a popular platform in Japan, Europe, and South America.
 
-- CPU: The MSX standard primarily used the 8-bit Zilog Z80 CPU at a clock speed of 3.58 MHz.
+* _**CPU:**_ The MSX standard primarily used the 8-bit Zilog Z80 CPU at a clock speed of 3.58 MHz.
 
-- Memory: Standard MSX machines came with a base memory range of 8 KB to 64 KB of RAM, but with memory expansions like a slot system allowed you to add more RAM, but the Z80 processor could only directly address 64KB at a time. Special techniques like memory banking were used to access larger amounts of memory.
+* _**Memory:**_ Standard MSX machines came with a base memory range of 8 KB to 64 KB of RAM, but with memory expansions like a slot system allowed you to add more RAM, but the Z80 processor could only directly address 64KB at a time. Special techniques like memory banking were used to access larger amounts of memory.
 
-- Storage: The storage capacity of MSX machines wasn't directly tied to the RAM, but rather relied on external storage options like cartridges (it had two catridges slots), floppy disk drives with capacities of 360 KB or 720 KB, or hard drives on later models.
+* _**Storage:**_ The storage capacity of MSX machines wasn't directly tied to the RAM, but rather relied on external storage options like cartridges (it had two catridges slots), floppy disk drives with capacities of 360 KB or 720 KB, or hard drives on later models.
 
-- Sound: The standard MSX sound chip was the General Instrument AY-3-8910, also known as a Programmable Sound Generator (PSG), but there were many expansions like the MSX-AUDIO, which was a standard for cartridges containing Yamaha FM synthesizer chips, like the Y8950. These offered richer and more complex sound capabilities compared to the base PSG chip.
+* _**Sound:**_ The standard MSX sound chip was the General Instrument AY-3-8910, also known as a Programmable Sound Generator (PSG), but there were many expansions like the MSX-AUDIO, which was a standard for cartridges containing Yamaha FM synthesizer chips, like the Y8950. These offered richer and more complex sound capabilities compared to the base PSG chip.
 
-- Display: The first MSX computers, which fell under the MSX1 standard, primarily used the Texas Instruments TMS9918A Video Display Processor (VDP). This VDP offered several video modes, but the most common characteristics were displayed text and graphics in a format with 256 horizontal pixels and 192 vertical pixels and a maximum of 16 colors on the screen at a time, although there was a wider selection of colors available (64) from which these 16 could be chosen.
+* _**Display:**_ The first MSX computers, which fell under the MSX1 standard, primarily used the Texas Instruments TMS9918A Video Display Processor (VDP). This VDP offered several video modes, but the most common characteristics were displayed text and graphics in a format with 256 horizontal pixels and 192 vertical pixels and a maximum of 16 colors on the screen at a time, although there was a wider selection of colors available (64) from which these 16 could be chosen.
 
 There wasn't a strict limit on the number of sprites the first MSX (MSX1) could draw per scanline due to limitations in the hardware and how it handled sprites, plus they were drawn horizontaly left to right. It depended on the complexity and positioning of the sprites being drawn at that moment. In theory, you could potentially fit all 32 sprites on a scanline if they were very simple and positioned close together. However, in practice, achieving this would be challenging and likely result in visual glitches due to the limited drawing time.
 
-- Original resolution: The original resolution of the first MSX (MSX1) was 256 x 192 pixels. This means the display could show a grid of 256 horizontal dots (pixels) and 192 vertical dots.
+* _**Original resolution:**_ The original resolution of the first MSX (MSX1) was 256 x 192 pixels. This means the display could show a grid of 256 horizontal dots (pixels) and 192 vertical dots.
 
-- Colors: 16 could be seen on the screen at once, but there was a bigger selection of colors that went up to 64 different colors.
+* _**Colors:**_ 16 could be seen on the screen at once, but there was a bigger selection of colors that went up to 64 different colors.
 
-- Aspect Ratio: Due to the way the TMS9918A VDP and early CRT televisions functioned, the pixels weren't perfect squares. They were likely slightly wider than tall, with estimates suggesting a ratio of 7:5 or close to 1.4:1, which lead to CRT televisions often overscanning the image, meaning they displayed a slightly larger picture than the actual number of pixels sent by the console, therefore distorting the images, but as video games and applications were designed for the way they appeared on TVs, which often meant a slightly stretched image, most users wouldn't have noticed or cared about the exact pixel ratio back then.
+* _**Aspect Ratio:**_ Due to the way the TMS9918A VDP and early CRT televisions functioned, the pixels weren't perfect squares. They were likely slightly wider than tall, with estimates suggesting a ratio of 7:5 or close to 1.4:1, which lead to CRT televisions often overscanning the image, meaning they displayed a slightly larger picture than the actual number of pixels sent by the console, therefore distorting the images, but as video games and applications were designed for the way they appeared on TVs, which often meant a slightly stretched image, most users wouldn't have noticed or cared about the exact pixel ratio back then.
 
-- Frames per second: The first MSX standard didn't have a fixed frame rate due to hardware limitations like the processing speed, video mode, software programming, ... and also because back then, frame rate wasn't a primary concern for developers compared to functionality and gameplay. Estimates suggest the range could be anywhere from 20 FPS to 60 FPS, but it's important to remember this is a rough estimate and could be even lower for complex games or higher for simpler ones.
+* _**Frames per second:**_ The first MSX standard didn't have a fixed frame rate due to hardware limitations like the processing speed, video mode, software programming, ... and also because back then, frame rate wasn't a primary concern for developers compared to functionality and gameplay. Estimates suggest the range could be anywhere from 20 FPS to 60 FPS, but it's important to remember this is a rough estimate and could be even lower for complex games or higher for simpler ones.
 
-- Power: power supply specifications say that early MSX computers typically came with external power supplies rated around 12V DC and 1A to 2A. This translates to a power draw of 12W to 24W.
+* _**Power:**_ power supply specifications say that early MSX computers typically came with external power supplies rated around 12V DC and 1A to 2A. This translates to a power draw of 12W to 24W.
 
-- Maximum sprites simultaneously on screen: 32 sprites (if they were very simple) and maximum 4 per horizontal line, but realistically expecting to see the full 32 sprites consistently on every scanline in an MSX1 game is very unlikely.
+* _**Maximum sprites simultaneously on screen:**_ 32 sprites (if they were very simple) and maximum 4 per horizontal line, but realistically expecting to see the full 32 sprites consistently on every scanline in an MSX1 game is very unlikely.
 
-- Sprite size: Even though the real minimum was 1x1, this was highly impractical, so 2x2 was the minimum usable size for a sprite and 8x16 was the maximum.
+* _**Sprite size:**_ Even though the real minimum was 1x1, this was highly impractical, so 2x2 was the minimum usable size for a sprite and 8x16 was the maximum.
 
-- Dimensions: Unfortunately, there wasn't a single standardized size for the first MSX computers (MSX1) because they were manufactured by various companies. However, here's a general idea of their dimensions:
+* _**Dimensions:**_ Unfortunately, there wasn't a single standardized size for the first MSX computers (MSX1) because they were manufactured by various companies. However, here's a general idea of their dimensions:
 
 * * Width: 30 cm - 40 cm
 * * Depth: 15 cm - 25 cm
 * * Height: 5 cm - 10 cm
 
-- Programming: MSX BASIC programming language.
+* _**Programming:**_ MSX BASIC programming language.
 
-- Operating system: MSX-DOS operating system.
+* _**Operating system:**_ MSX-DOS operating system.
 
-- Video output: It could be composite, RGB, or S-video.
+* _**Video output:**_ It could be composite, RGB, or S-video.
 
 # History
 
-Konami
+The Goonies video game has a bit of a complex history, with multiple versions released on different platforms, the first one being released in 1985 by Datasoft to coincide with the popularity of the movie. It was an unrelated single-screen platformer for the Commodore 64 home computer and the connection to the movie was loose, with your character not being any of the Goonies and the enemies being generic instead of the Fratellis.
+
+In 1986, Konami developed this arcade game titled "Vs. The Goonies." It was a strange and confusing entry, featuring a two-player cooperative format where you played as Mikey and captured Goonies instead of rescuing them. The enemies were oddly dressed figures resembling the Blues Brothers instead of the Fratellis. This version never received a home console release in North America, likely due to its unconventional gameplay and thematic disconnect from the movie.
+
+In 1986, Konami also developed and released the most well-known "The Goonies" video game for the Famicom alongside the MSX version. Unlike the previous entries, it offered a more faithful adaptation of the movie's story and characters. You played as Mikey, exploring intricate levels, solving puzzles, and rescuing your captured Goonie friends. This version eventually received a localized release for the NES in North America and Europe in 1987. It became a popular title, remembered for its challenging gameplay and exploration elements.
+
+And finally a year later, in 1987, building on the success of the first NES game, Konami released "The Goonies II" in 1987 for the Famicom (NES) in Japan. This was a sequel with a completely original story not based on the movie. It featured Mikey venturing back into the underground world to find a lost treasure. While not as iconic as the first game, "The Goonies II" offered more action-oriented gameplay and received a localized NES release in North America and Europe later in 1987.
