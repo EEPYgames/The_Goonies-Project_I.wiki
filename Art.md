@@ -1,8 +1,9 @@
 ## INDEX
 
 *  [Mood analysis & Concept art](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Art#Mood-analysis-&-Concept-art)
-* * Covers
+* * [Covers](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Art##Covers)
 * * Manuals
+
 *  [Sprites](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Art#Sprites)
 
 *  [Level art](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Art#Level-art)
