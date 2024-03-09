@@ -93,6 +93,8 @@ There wasn't a strict limit on the number of sprites the first MSX (MSX1) could 
 * * Depth: 15 cm - 25 cm
 * * Height: 5 cm - 10 cm
 
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/093c35f3-1cca-4f51-b904-8bd09657b19d)
+
 * _**Programming:**_ MSX BASIC programming language.
 
 * _**Operating system:**_ MSX-DOS operating system.
@@ -102,6 +104,8 @@ There wasn't a strict limit on the number of sprites the first MSX (MSX1) could 
 # History
 
 The Goonies video game has a bit of a complex history, with multiple versions released on different platforms, the first one being released in 1985 by Datasoft to coincide with the popularity of the movie. It was an unrelated single-screen platformer for the Commodore 64 home computer and the connection to the movie was loose, with your character not being any of the Goonies and the enemies being generic instead of the Fratellis.
+
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/8bb41273-aed3-4b16-bca0-2f697163f901)
 
 In 1986, Konami developed this arcade game titled "Vs. The Goonies." It was a strange and confusing entry, featuring a two-player cooperative format where you played as Mikey and captured Goonies instead of rescuing them. The enemies were oddly dressed figures resembling the Blues Brothers instead of the Fratellis. This version never received a home console release in North America, likely due to its unconventional gameplay and thematic disconnect from the movie.
 
