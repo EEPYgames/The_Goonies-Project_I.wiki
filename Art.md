@@ -57,12 +57,17 @@ In the UI section we can find the Title Screen, the fonts used, Items and other 
 
 [Click Here](https://github.com/EEPYgames/The_Goonies-Project_I/tree/main/UI) to see the UI elements.
 
-- TileMaps
+- Tile Maps
 
-[Click Here](https://github.com/EEPYgames/The_Goonies-Project_I/tree/main/Tilemaps) to see the tile maps used to make the levels.
+Here we can see the tile maps which were used to make the levels.
+
+[Click Here](https://github.com/EEPYgames/The_Goonies-Project_I/tree/main/Tilemaps) to see the tile maps.
 
 - Sequences
 
+Here we can see the sequences used at the beginning of the game and between levels.
+
+[Click Here](https://github.com/EEPYgames/The_Goonies-Project_I/tree/main/Sequences) to see the animations used to make the sequences.
 
 
 # Level Art
