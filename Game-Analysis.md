@@ -59,6 +59,8 @@ MSX was an 8-bit home computer standard released in the mid-1980s. It was create
 
 * _**CPU:**_ The MSX standard primarily used the 8-bit Zilog Z80 CPU at a clock speed of 3.58 MHz.
 
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/4ecf2588-bc72-4304-8ab9-ecee1098fbc6)
+
 * _**Memory:**_ Standard MSX machines came with a base memory range of 8 KB to 64 KB of RAM, but with memory expansions like a slot system allowed you to add more RAM, but the Z80 processor could only directly address 64KB at a time. Special techniques like memory banking were used to access larger amounts of memory.
 
 * _**Storage:**_ The storage capacity of MSX machines wasn't directly tied to the RAM, but rather relied on external storage options like cartridges (it had two catridges slots), floppy disk drives with capacities of 360 KB or 720 KB, or hard drives on later models.
