@@ -23,6 +23,19 @@ Next we have the art used for the cartridge of the game.
 
 ## Manual
 
+The game included a manual which explained how to play, the characters and the components of the game, the next images show the cover of the manual and its contents in English.
+
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/95e47d93-43dd-4228-b03c-9143f7f81fe7)
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/4bcb4402-5664-4b8c-966c-2286bf91ac44)
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/2ea8e51c-b63b-4d88-bf4d-e14cad52e81e)
+
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/3c4713e7-ed25-44d2-8756-7c38f5793305)
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/cbcb2ffb-7b2f-42d7-9514-f549ac792ccc)
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/e8779c5b-de23-4573-aa6c-5a5f788e8dce)
+
+
+
+
 ##
 
 # Sprites
