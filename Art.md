@@ -51,4 +51,18 @@ Here we can find pick-up objects and other objects that are found in the game wh
 
 [Click Here](https://github.com/EEPYgames/The_Goonies-Project_I/tree/main/Objects) to see the sprites of the objects that appear in the game.
 
+- UI
+
+In the UI section we can find the Title Screen, the fonts used, Items and other UI elements.
+
+[Click Here](https://github.com/EEPYgames/The_Goonies-Project_I/tree/main/UI) to see the UI elements.
+
+- TileMaps
+
+[Click Here](https://github.com/EEPYgames/The_Goonies-Project_I/tree/main/Tilemaps) to see the tile maps used to make the levels.
+
+- Sequences
+
+
+
 # Level Art
