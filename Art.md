@@ -9,7 +9,9 @@
 # Mood analysis & Concept art
 
 # Sprites
-- Player and enemies
+- Characters and attacks
 
-In the Player and enemies category you can find the sprites and animations of the player and enemies that appear in the game
+In the Characters and attacks category you can find the sprites and animations of the player, enemies and other characters that appear in the playable part of the game with their respective attacks or effects.
+
+
 # Level Art
