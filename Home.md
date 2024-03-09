@@ -28,14 +28,16 @@ The game roughly follows the film, the main character being Mikey, with stages r
 
 ## INDEX
 
-1.  [General analysis](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Game-Analysis)
+1. [Home](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Home)
 
-2. [Design](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design)
+2.  [General analysis](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Game-Analysis)
 
-3. [UI](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/UI)
+3. [Design](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design)
 
-4. [Audio](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Audio)
+4. [UI](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/UI)
 
-5. [Art](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Art)
+5. [Audio](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Audio)
 
-6. [External links](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/EXTERNAL-LINKS)
+6. [Art](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Art)
+
+7. [External links](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/EXTERNAL-LINKS)
