@@ -37,6 +37,19 @@ As Hen-House Harry, the player must collect the twelve eggs positioned in each l
 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/95a52a46-ba56-4beb-856e-36cddc4a48ec)
 
+- Popeye I & II:
+
+Popeye is a 1982 platform game developed and released by Nintendo as an arcade video game. It is based on the comic strip of the same name created by E. C. Segar and licensed from King Features Syndicate.
+The object of the game is for Popeye the Sailor to collect a certain number of items dropped by Olive Oyl, depending on the level — 24 hearts, 16 musical notes, or 24 letters in the word "HELP" — while avoiding the Sea Hag, Brutus, and other dangers. The player can make Popeye walk back and forth and up and down stairs and ladders with a 4-way joystick. There is a punch button, but unlike similar games of the period, no jump button.
+
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/5db91963-2789-4997-ba5e-056140152756)
+
+Meanwhile Popeye II was developed by Copya System and published by Sigma Enterprises for the Game Boy as a sequel to Popeye.
+
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/95aae62d-e66e-4fa6-8a49-892bb6379588)
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/2a51881d-26d6-4e40-88c2-f847a6ddfcde)
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/31d51b5c-83c1-4813-9e3c-32d96333c29e)
+
 
 # Marketing positioning
 
