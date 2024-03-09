@@ -1,5 +1,5 @@
 1. [Home](https://github.com/EEPYgames/The_Goonies-Project_I/wiki)
-* EEPY Games Project I: The Goonies
+* [EEPY Games Project I: The Goonies](https://github.com/EEPYgames/The_Goonies-Project_I/wiki#EEPY-Games-Project-I:-The-Goonies)
    * Our team
       * Team members
 * The Goonies
