@@ -15,16 +15,20 @@ The Goonies is a 1986 platform game based on the film of the same name produced 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/6c2068a6-7d7a-4230-98a6-6847553ca294)
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/77c268cf-1929-4163-aa67-8e4cb7c8d134)
 
+_Screenshots of different sections of the game The Goonies_
+
 # Similar games
 
 * _**The Goonies II:**_
 
-The Goonies II is an adventure platform video game developed and published by Konami for the Nintendo Entertainment System. It's a sequel to the video game The Goonies.
-The Goonies II is considered an early example of a exploration platform game, with open level design similar to Pitfall II: Lost Caverns and Castlevania II. The game features two modes of play: platform and first-person. Most of the game is played as the former as the player works through a non-linear map. The player moves Mikey to new areas of the map by ladders or doors that may act as warp zones. Several different types of zones are found in the game, each with distinct enemies, graphics and music.
+The Goonies II is an adventure platform video game developed and published by Konami for the Nintendo Entertainment System. It's a sequel to the video game "The Goonies".
+The Goonies II is considered an early example of a exploration platform game, with open level design similar to "Pitfall II: Lost Caverns" and "Castlevania II". The game features two modes of play: platform and first-person. Most of the game is played as the former as the player works through a non-linear map. The player moves Mikey to new areas of the map by ladders or doors that may act as warp zones. Several different types of zones are found in the game, each with distinct enemies, graphics and music.
 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/b93843ee-b948-426e-997d-da77f31997eb)
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/bedc4a78-4d56-48bc-a36a-6edfa3ac8878)
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/03f97188-7ef1-489d-91e9-8916e0963db1)
+
+_Screenshots of different sections of the game The Goonies II_
 
 * _**Chuckie Egg:**_
 
@@ -33,6 +37,8 @@ As Hen-House Harry, the player must collect the twelve eggs positioned in each l
 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/95a52a46-ba56-4beb-856e-36cddc4a48ec)
 
+_Screenshots of different sections of the game Chuckie Egg_
+
 * _**Popeye I & II:**_
 
 Popeye is a 1982 platform game developed and released by Nintendo as an arcade video game. It is based on the comic strip of the same name created by E. C. Segar and licensed from King Features Syndicate.
@@ -40,12 +46,16 @@ The object of the game is for Popeye the Sailor to collect a certain number of i
 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/5db91963-2789-4997-ba5e-056140152756)
 
+_Screenshots of different sections of the game Popeye_
+
 Meanwhile Popeye II was developed by Copya System and published by Sigma Enterprises for the Game Boy as a sequel to Popeye.
 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/95aae62d-e66e-4fa6-8a49-892bb6379588)
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/2a51881d-26d6-4e40-88c2-f847a6ddfcde)
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/31d51b5c-83c1-4813-9e3c-32d96333c29e)
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/e586d6f0-e6a2-4b52-a4df-8f229f30e91c)
+
+_Screenshots of different sections of the game Popeye II_
 
 * Other similar games:
 
@@ -61,11 +71,15 @@ MSX was an 8-bit home computer standard released in the mid-1980s. It was create
 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/167eb6a9-c66a-45fa-bdfe-7cd5877d7fa6)
 
+_Zilog Z80 CPU_
+
 * _**Memory:**_ Standard MSX machines came with a base memory range of 8 KB to 64 KB of RAM, but with memory expansions like a slot system allowed you to add more RAM, but the Z80 processor could only directly address 64KB at a time. Special techniques like memory banking were used to access larger amounts of memory.
 
 * _**Storage:**_ The storage capacity of MSX machines wasn't directly tied to the RAM, but rather relied on external storage options like cartridges (it had two catridges slots), floppy disk drives with capacities of 360 KB or 720 KB, or hard drives on later models.
 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/c92e4eac-584d-42b5-91a0-8aaf5e0ed1dd)
+
+_Different game cartridges_
 
 * _**Sound:**_ The standard MSX sound chip was the General Instrument AY-3-8910, also known as a Programmable Sound Generator (PSG), but there were many expansions like the MSX-AUDIO, which was a standard for cartridges containing Yamaha FM synthesizer chips, like the Y8950. These offered richer and more complex sound capabilities compared to the base PSG chip.
 
@@ -95,6 +109,8 @@ There wasn't a strict limit on the number of sprites the first MSX (MSX1) could 
 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/093c35f3-1cca-4f51-b904-8bd09657b19d)
 
+_One of the many models of the MSX home computer_
+
 * _**Programming:**_ MSX BASIC programming language.
 
 * _**Operating system:**_ MSX-DOS operating system.
@@ -107,12 +123,18 @@ The Goonies video game has a bit of a complex history, with multiple versions re
 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/8bb41273-aed3-4b16-bca0-2f697163f901)
 
+_Datasoft's logo_
+
 In 1986, Konami developed this arcade game titled "Vs. The Goonies." It was a strange and confusing entry, featuring a two-player cooperative format where you played as Mikey and captured Goonies instead of rescuing them. The enemies were oddly dressed figures resembling the Blues Brothers instead of the Fratellis. This version never received a home console release in North America, likely due to its unconventional gameplay and thematic disconnect from the movie.
 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/eab6ea29-e7d6-4a85-b7b0-5357f1d60f81)
 
+_Konami's logo_
+
 In 1986, Konami also developed and released the most well-known "The Goonies" video game for the Famicom alongside the MSX version. Unlike the previous entries, it offered a more faithful adaptation of the movie's story and characters. You played as Mikey, exploring intricate levels, solving puzzles, and rescuing your captured Goonie friends. This version eventually received a localized release for the NES in North America and Europe in 1987. It became a popular title, remembered for its challenging gameplay and exploration elements.
 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/73efb043-24b4-4c34-b7b6-acdc20020be1)
+
+_The original Famicom_
 
 And finally a year later, in 1987, building on the success of the first NES game, Konami released "The Goonies II" in 1987 for the Famicom (NES) in Japan. This was a sequel with a completely original story not based on the movie. It featured Mikey venturing back into the underground world to find a lost treasure. While not as iconic as the first game, "The Goonies II" offered more action-oriented gameplay and received a localized NES release in North America and Europe later in 1987.
