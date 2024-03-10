@@ -1,14 +1,19 @@
 ## INDEX
 
-- Narrative structure
+- [Narrative structure](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Narrative-structure)
 
-- Analysis the level
+- [Analysis of the levels](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Analysis-of-the-levels)
+   - [Stage 1](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Stage-1)
+   - [Stage 2](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Stage-2)
+   - [Stage 3](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Stage-3)
+   - [Stage 4](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Stage-4)
+   - [Stage 5](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Stage-5)
 
-- Gameplay
+- [Gameplay](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Gameplay)
 
-- Mechanics
+- [Mechanics](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Mechanics)
 
-- Controls
+- [Controls](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Controls)
 
 # Narrative structure
 
