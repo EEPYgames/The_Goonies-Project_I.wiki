@@ -33,7 +33,11 @@ In this version of The Goonies (for MSX) we play as Sloth (a character who was m
 | Enemies |      |      |
 | ----- | ---- | ---- |
 |Skeleton Head| Moves either left and right on the floor, jumping around on the floor or jumping when the player is near||
-|||
+|Yellow Enemy| Moves quickly and fires a gun when it spots the player||
+|Blue Enemy| Moves slowly and fires a gun when it spots the player||
+|Bat| It appears on caves and moves up and down while targeting the player||
+
+
 
 # Gameplay
 
