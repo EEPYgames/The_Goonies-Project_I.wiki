@@ -12,7 +12,17 @@
 * [History of the game](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Game-Analysis#History-of-the-game)
 
 3. [Design](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design)
-
+* [Narrative structure](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Narrative-structure)
+* [Analysis of the levels](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Analysis-of-the-levels)
+   * [Stage 1](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Stage-1)
+   * [Stage 2](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Stage-2)
+   * [Stage 3](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Stage-3)
+   * [Stage 4](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Stage-4)
+   * [Stage 5](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Stage-5)
+   * [ITEMS](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#ITEMS)
+* [Gameplay](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Gameplay)
+* [Mechanics](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Mechanics)
+* [Controls](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Controls)
 
 4. [UI](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/UI)
 * [Game workflow](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/UI#Game-workflow)
