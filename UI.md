@@ -26,6 +26,40 @@ Lastly, an image very similar to the one previous to the sequence appears, the o
 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/99cca1ca-4443-4b4c-be0a-a2bf1ae1b6e0)
 
+##Stage Clear
+
+Every time a stage is completed, a sequence very similar to the one at the start of the game will appear.
+
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/4e3ffc7d-8214-4741-9fd4-6e8b59da862d)
+
+After the sequence, a key word appears on screen so that the player can continue the game from that point at any time.
+
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/8cdd95ca-44aa-4b97-996e-3fa8d4cbfded)
+
+Lastly, the number of the next stage will appear on screen.
+
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/c7adcb0a-fdce-4978-9259-ea425d1a397e)
+
+##Game Over
+
+When the player's HP gets to zero, a game over screen will appear
+
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/d714991f-9bbf-43dc-a298-6f280dba4f90)
+
+After the Game Over screen, another screen with the current stage will appear.
+
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/d6f6e104-d00c-456b-bfe8-eddedeab2f9a)
+
+## End of the Game
+
+When all stages have been cleared and all of the Goonies have been rescued, the final screen will appear.
+This final screen consists of a variation of the sequence of the start of the game, but this time, instead of the villain kidnapping the Goonies, he is punched in the face and all the Goonies celebrate. 
+A text saying "Good Enough!" appears on top, then it changes to "Goonies!" and it finally changes to "The end".
+
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/d6346b31-6dcc-4a7d-84bf-7716a172cbfc)
+
+
+
 
 # HUD analysis
 
