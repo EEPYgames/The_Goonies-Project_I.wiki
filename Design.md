@@ -69,7 +69,15 @@ The traps used are the same as in the previous stages, but a new one is introduc
 
 # Gameplay
 
+Unlike the Famicom and Disk System versions where you control Mikey, The Goonies for MSX throws you into the action as Sloth, the lovable but misunderstood member of the Goonies gang. This side-scrolling platformer still has you saving your pals from the clutches of the Fratelli Gang, but with a fresh perspective.
 
+The game offers a password system, letting you jump ahead if you get stuck. It also introduces a neat health mechanic: your "vitality" bar depletes when Sloth gets hurt, but as you gain "experience" by defeating enemies, his overall health improves, allowing him to take more punishment.
+
+Exploration is key! You'll need to find hidden keys to unlock gates as you navigate the five maze-like underground levels. To aid Sloth on his journey, there are power-ups scattered throughout. Helmets and jackets shield him from the harsh environment, spellbooks boost his movement speed, and treasure bags offer bonus points or even enhance his health and experience.
+
+Be prepared to face a variety of dangers! Booby traps like falling boulders, environmental hazards like waterfalls, and classic enemies like bats, skeletons, and even the Fratelli Gang all pose a threat. While you can punch out the bats and skeletons, the Fratellis require a different strategy – you can only slow them down for a short while.
+
+This rephrased version focuses on the unique aspects of the MSX version, highlights the gameplay mechanics, and uses more engaging language to describe the overall experience.
 
 # Mechanics
 
