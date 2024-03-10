@@ -1,6 +1,9 @@
 ## INDEX
 
 - Game workflow
+   - Stage Clear
+   - Game Over
+   - End of the game
 
 - HUD analysis
 
