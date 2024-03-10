@@ -20,9 +20,11 @@ _**Alba Fernández Hernández:**_
 
 # The Goonies
 
-The Goonies is a 1986 platform game based on the film of the same name produced by Konami for the Family Computer in Japan. It was later re-released in Disk System format in 1988. While the game was never officially sold in North America, an arcade port was released for the Vs. System under the title Vs. The Goonies. A sequel was released titled The Goonies II, which saw a worldwide retail release.
+The Goonies is a 1986 platform game based on the film of the same name produced by Konami for the Family Computer in Japan, and also for the MSX home computer, even though The Goonies for the MSX in 1986 offers a distinct experience compared to the NES version.
 
-The game roughly follows the film, the main character being Mikey, with stages resembling the restaurant, caverns and a pirate ship. The game also recreates one scene from the film where the Goonies are on a beach watching The Inferno ship sail away. Throughout the journey, Mikey has to find three keys and one Goonie for each level. He does so by using bombs to blow open the doors concealing them. Mikey can advance to next level after finding the three keys, but in order to really 'finish' the game, Mikey must also free all the Goonies to access the game's final level. Otherwise, the game will restart from the first level.
+The MSX version is known for its difficulty. You only get one life, though passwords are provided between stages to help with progress. The graphics are a bit simpler compared to the NES, but the music is still catchy and the gameplay holds its own as a challenging and rewarding platformer.
+
+Unlike the NES game where you control Mikey, the MSX version puts you in the shoes of Sloth (the Fratelli brother with a heart of gold). The game features five vast, non-linear stages, each consisting of 25 interconnected screens. This allows for more freedom in exploration compared to the NES's more linear levels.Sloth punches his way through enemies like bats and skulls. He can also collect items to aid his progress. A key twist is that you need to rescue all seven Goonies in each stage, making them significantly longer than the NES stages where you only save one per level. Keys replace bombs as the method to open doors, but you can only carry one key at a time, adding a strategic element.
 
    ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/162115735/e8288a6c-1c0b-44f9-ae83-d0460b56a88f)
 
