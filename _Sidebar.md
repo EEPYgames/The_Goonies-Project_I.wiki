@@ -22,6 +22,15 @@
    * [ITEMS](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#ITEMS)
 * [Gameplay](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Gameplay)
 * [Mechanics](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Mechanics)
+   - [Dificulty](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Dificulty)
+   - [Movement](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Movement)
+      - [Player movement](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Player-movement)
+      - [Enemies movement](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Enemies-movement)
+   - [Punching](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Punching)
+   - [Score](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Score)
+   - [Powerups](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Powerups)
+   - [EXP](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#EXP)
+
 * [Controls](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Controls)
 
 4. [UI](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/UI)
