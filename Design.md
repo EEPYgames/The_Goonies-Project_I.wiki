@@ -24,19 +24,31 @@ In this version of The Goonies (for MSX) we play as Sloth (a character who was m
 
 | Traps |      |      |
 | ----- | ---- | ---- |
-|Stalactite| They are in the ceiling of the cave and will fall if you get close to them, the player can protect themselves with a yellow helmet||
-|Water Drop| They fall from certain points of the ceiling with a constant frequency, the player can protect themselves with a gray waterproof clothing||
-|Waterfall| A waterfall flows with a constant frequency, the player can protect themselves with blue waterproof clothing ||
-|Hanging rock| A climbable rock linked to the ceiling with a chain moves up and down, the player will die instantly if they get crushed||
-|Water Vapor| Vapor exits pipes at with a constant frequency, the player can protect themselves with yellow waterproof clothing||
+|Stalactite| They are in the ceiling of the cave and will fall if you get close to them, the player can protect themselves with a yellow helmet| ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/4a69c8b7-ce9d-4562-99d2-e36a31c456c6)|
+|Water Drop| They fall from certain points of the ceiling with a constant frequency, the player can protect themselves with a gray waterproof clothing|![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/8ae68be4-28f4-4d0d-91a5-e1d49a3689aa)|
+|Waterfall| A waterfall flows with a constant frequency, the player can protect themselves with blue waterproof clothing |![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/9a9f18f1-bc7e-4265-95e4-92ecc5fb4377)|
+|Hanging rock| A climbable rock linked to the ceiling with a chain moves up and down, the player will die instantly if they get crushed|![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/4e315ea8-b929-4f50-bc5e-7c7909f17cf7)|
+|Water Vapor| Vapor exits pipes at with a constant frequency, the player can protect themselves with yellow waterproof clothing|![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/707f6ca8-2e82-4375-830d-7bb711b8f03c)|
 
 | Enemies |      |      |
 | ----- | ---- | ---- |
-|Skeleton Head| Moves either left and right on the floor, jumping around on the floor or jumping when the player is near||
-|Yellow Enemy| Moves quickly and fires a gun when it spots the player||
-|Blue Enemy| Moves slowly and fires a gun when it spots the player||
-|Bat| It appears on caves and moves up and down while targeting the player||
+|Skeleton Head| Moves either left and right on the floor, jumping around on the floor or jumping when the player is near| ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/2930cf94-f2c7-499f-9215-711fb9d8a1f2)|
+|Yellow Enemy| Moves quickly and fires a gun when it spots the player| ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/4b7be9d4-2f5c-4dd6-9931-f9cc994dfc93)|
+|Blue Enemy| Moves slowly and fires a gun when it spots the player| ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/10ed1c37-c3d5-47a0-a1e1-898ae0cf8056) |
+|Bat| It appears on caves and moves up and down while targeting the player| ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/19f16b80-8113-4d49-8b34-5960aaf259eb)|
 
+## Stage 2
+
+On Stage 2, the same traps as in Stage 1 are found. 
+
+On Stage 2 we can find the same enemies as in Stage 1, but some more enemies are introduces, these enemies are:
+
+
+| Enemies |      |      |
+| ----- | ---- | ---- |
+|Green enemy | Moves really fast and deals damage to the player by running into them|![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/75915434-c68a-44a4-b12f-6d5839c5aec6)|
+|Red enemy| Moves fast and fires a gun while always following the player|![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/78e6471d-4f6b-498c-9e3f-cd93d78dd62c)|
+|Skeleton| Attacks throwing bones to the player|![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/22f35e35-59bb-456d-932a-c031627ee2ff)|
 
 
 # Gameplay
