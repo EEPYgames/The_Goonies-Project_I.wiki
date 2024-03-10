@@ -26,7 +26,7 @@ Lastly, an image very similar to the one previous to the sequence appears, the o
 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/99cca1ca-4443-4b4c-be0a-a2bf1ae1b6e0)
 
-##Stage Clear
+## Stage Clear
 
 Every time a stage is completed, a sequence very similar to the one at the start of the game will appear.
 
@@ -40,7 +40,7 @@ Lastly, the number of the next stage will appear on screen.
 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/c7adcb0a-fdce-4978-9259-ea425d1a397e)
 
-##Game Over
+## Game Over
 
 When the player's HP gets to zero, a game over screen will appear
 
