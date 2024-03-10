@@ -104,7 +104,9 @@ This rephrased version focuses on the unique aspects of the MSX version, highlig
 
 # Mechanics
 
+## Difficulty
 
+In general, we could say the game has a very lineal and standard difficulty line, introducing enemies and traps gradually adding more difficulty over time. When the player has already learnt how to deal with a particular trap or enemy, the game combines them creating a new challenge.
 
 # Controls
 
