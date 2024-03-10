@@ -23,8 +23,8 @@ _Screenshots of different sections of the game The Goonies_
 
 * _**[The Goonies II:](https://en.wikipedia.org/wiki/The_Goonies_II)**_
 
-The Goonies II is an adventure platform video game developed and published by Konami for the Nintendo Entertainment System. It's a sequel to the video game "The Goonies".
-The Goonies II is considered an early example of a exploration platform game, with open level design similar to "[Pitfall II: Lost Caverns](https://en.wikipedia.org/wiki/Pitfall_II:_Lost_Caverns)" and "[Castlevania II: Simon's Quest](https://en.wikipedia.org/wiki/Castlevania_II:_Simon%27s_Quest)". The game features two modes of play: platform and first-person. Most of the game is played as the former as the player works through a non-linear map. The player moves Mikey to new areas of the map by ladders or doors that may act as warp zones. Several different types of zones are found in the game, each with distinct enemies, graphics and music.
+The Goonies II, a follow-up to the original Goonies game, takes you on a platforming adventure with a twist. Developed by Konami, this NES title is an early example of an "exploration platformer." Think of it like  "[Pitfall II: Lost Caverns](https://en.wikipedia.org/wiki/Pitfall_II:_Lost_Caverns)" or "[Castlevania II: Simon's Quest](https://en.wikipedia.org/wiki/Castlevania_II:_Simon%27s_Quest)", where you have a vast world to uncover, not just a straight path from start to finish.
+The game blends two playstyles: platforming and first-person exploration. You'll mostly be in Mikey's shoes, navigating a sprawling, non-linear map. Ladders and doors help you reach new areas, some even acting as warps to different zones. Get ready for a variety of environments, each with its own enemies, graphics, and music, keeping the adventure fresh!
 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/b93843ee-b948-426e-997d-da77f31997eb)
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/bedc4a78-4d56-48bc-a36a-6edfa3ac8878)
@@ -34,8 +34,9 @@ _Screenshots of different sections of the game The Goonies II_
 
 * _**[Chuckie Egg:](https://en.wikipedia.org/wiki/Chuckie_Egg)**_
 
-Chuckie Egg is a video game released by [A&F Software](https://www.mobygames.com/company/5326/af-software-ltd/) in 1983 initially for the [ZX Spectrum](https://en.wikipedia.org/wiki/ZX_Spectrum), [BBC Micro](https://en.wikipedia.org/wiki/BBC_Micro), and [Dragon 32/64](https://en.wikipedia.org/wiki/Dragon_32/64), and it was later addapted to many other computers and consoles.
-As Hen-House Harry, the player must collect the twelve eggs positioned in each level, before a countdown timer reaches zero. In addition there are piles of seed which may be collected to increase points and stop the countdown timer for a while, but will otherwise be eaten by hens that patrol the level, causing them to pause. If the player touches a hen or falls through a gap in the bottom of the level, they lose a life. You can complete the eigth levels multiple times, with additional enemies and dificulties.
+Chuckie Egg was a platformer game hatched in 1983 by [A&F Software](https://www.mobygames.com/company/5326/af-software-ltd/). Originally clucking its way onto the [ZX Spectrum](https://en.wikipedia.org/wiki/ZX_Spectrum), [BBC Micro](https://en.wikipedia.org/wiki/BBC_Micro), and [Dragon 32/64](https://en.wikipedia.org/wiki/Dragon_32/64), it later spread its wings to many other computers and consoles.
+You take control of Hen-House Harry, a determined farmer on a mission. In each level, you'll need to gather all twelve eggs before the timer runs out. But watch out for those pesky hens! They'll gobble up any loose seeds you collect, which not only grant points but also pause the timer momentarily. Touch a hen or fall off the bottom of the screen, and you'll lose a life.
+The fun doesn't stop after eight levels! You can keep replaying them with new challenges and enemies to scramble your way through.
 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/95a52a46-ba56-4beb-856e-36cddc4a48ec)
 
@@ -43,8 +44,9 @@ _Screenshots of different sections of the game Chuckie Egg_
 
 * _**[Popeye](https://en.wikipedia.org/wiki/Popeye_(video_game)) & [Popeye II](https://en.wikipedia.org/wiki/Popeye_2):**_
 
-Popeye is a 1982 platform game developed and released by [Nintendo](https://en.wikipedia.org/wiki/Nintendo) as an [arcade video game](https://en.wikipedia.org/wiki/Arcade_game). It is based on the comic strip of the same name created by [E. C. Segar](https://en.wikipedia.org/wiki/E._C._Segar) and licensed from [King Features Syndicate]( https://en.wikipedia.org/wiki/King_Features_Syndicate).
-The object of the game is for [Popeye the Sailor](https://en.wikipedia.org/wiki/Popeye) to collect a certain number of items dropped by [Olive Oyl](https://en.wikipedia.org/wiki/Olive_Oyl), depending on the level — 24 hearts, 16 musical notes, or 24 letters in the word "HELP" — while avoiding the [Sea Hag](https://en.wikipedia.org/wiki/Sea_Hag), [Brutus](https://en.wikipedia.org/wiki/Bluto), and other dangers. The player can make Popeye walk back and forth and up and down stairs and ladders with a 4-way joystick. There is a punch button, but unlike similar games of the period, no jump button.
+On 1982, [Nintendo](https://en.wikipedia.org/wiki/Nintendo) brought the iconic [Popeye the Sailor](https://en.wikipedia.org/wiki/Popeye) to life in a thrilling [arcade video game](https://en.wikipedia.org/wiki/Arcade_game). This game, based on the beloved comic strip by [E. C. Segar](https://en.wikipedia.org/wiki/E._C._Segar), puts you in Popeye's shoes as he braves the high seas to win the heart of [Olive Oyl](https://en.wikipedia.org/wiki/Olive_Oyl).
+But it's not all smooth sailing! To impress Olive, you'll need to collect a specific number of items she throws down from above, depending on the level. Be it 24 hearts, 16 musical notes, or even spelling out "HELP" with 24 letters, Popeye's gotta catch 'em all!
+While you navigate the levels with a four-way joystick, there's a twist - there's no jump button! You can steer Popeye back and forth, and climb up and down stairs and ladders, but jumping is out of the question. That means strategic maneuvering is key to avoid [Brutus](https://en.wikipedia.org/wiki/Bluto) (also known as Bluto), the [Sea Hag](https://en.wikipedia.org/wiki/Sea_Hag), and other seafaring foes who stand in your way.
 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/5db91963-2789-4997-ba5e-056140152756)
 
