@@ -98,3 +98,28 @@ This rephrased version focuses on the unique aspects of the MSX version, highlig
 
 # Controls
 
+The game mainly uses the keyboard cursor keys or the joystick if you hade one.
+
+- _**UP:**_ Jump straight up, climb up the vines.
+- _**LEFT:**_ Go to the left.
+- _**RIGHT:**_ Go to the right.
+- _**DOWN:**_ Climb down the vines.
+
+And additionaly:
+
+- _**UP + LEFT:**_ Jump diagonally left.
+- _**UD + RIGHT:**_ Jump diagonally right.
+
+The rest of the actions were done automatically (or partially). For example:
+
+- _**Grabbing the keys for the cages:**_ You got the key by passing directly in front of it. Once you aquired the key, it was indicated in the lower right-hand portion of the screen.
+
+- _**Opening cages:**_ The cages automatically open if you walk in front of the keyhole while having a key in your possesion.
+
+- _**Moving between scenes:**_ Positioning Sloth at one of the skull entry ports and having him **jump up** will make you change scenes.
+
+Last but not least, when you have saved all the 7 Goonies, having successfully completed the level, a key word is displayed on the screen. You must follow it to change stages.
+
+When the demonstration screen is being displayed, pressing the keys **CTRL** + **K** simultaneously will make you see the prompt "KEY WORD?". Then you just have to enter the key word in order to get to the next stage, and press the **RETURN** key.
+
+If you've made a mistake entering the key word, you just have to repeat this process as you will be returned to the demonstration screen.
