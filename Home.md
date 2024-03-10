@@ -1,6 +1,6 @@
 # EEPY Games Project I: The Goonies
 
-![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/162115735/7735fad0-f1ae-44a0-b8da-2cb103a39caf)
+
 
 _EEPY Games logo_
 
