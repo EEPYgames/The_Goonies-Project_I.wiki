@@ -150,7 +150,7 @@ Each enemy defeated or action has a number of points assigned, in this table we 
 
 ## Powerups
 
-Certain Items can help the player by giving them power ups, some effects last forever and others disappear after certain conditions, these items and their functions are explained in detail in the table above in the "Items" section.
+Certain Items can help the player by giving them power ups, some effects last forever and others disappear after certain conditions, these items and their functions are explained in detail in the [table above](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#ITEMS) in the "Items" section.
 
 ## EXP
 
