@@ -13,6 +13,14 @@
 - [Gameplay](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Gameplay)
 
 - [Mechanics](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Mechanics)
+   - [Dificulty](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Dificulty)
+   - [Movement](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Movement)
+      - [Player movement](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Player-movement)
+      - [Enemies movement](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Enemies-movement)
+   - [Punching](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Punching)
+   - [Score](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Score)
+   - [Powerups](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Powerups)
+   - [EXP](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#EXP)
 
 - [Controls](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Controls)
 
@@ -119,9 +127,10 @@ Overall, we couldn't say that the game starts easy, as lots of enemies that appe
 
 ## Movement
 
+### Player movement
 The player can move side to side, climb vines and jump. The game is kind of simple in this aspect, as the powerups which the player obtains throughout the game do not affect its movement. There is not a double jump or a dash for instance, but the game does not need it, it works perfectly well in its simplicity.
 
-## Enemies Movement
+### Enemies Movement
 
 There are different enemies, some share movement and other can have multiple patterns of movement. 
 The skeleton head for instance can move either left and right on the floor, jumping around on the floor or jumping when the player is near.
