@@ -30,7 +30,6 @@
    - [Score](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Score)
    - [Powerups](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Powerups)
    - [EXP](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#EXP)
-
 * [Controls](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Controls)
 
 4. [UI](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/UI)
