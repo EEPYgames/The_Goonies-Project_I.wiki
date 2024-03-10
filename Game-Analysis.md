@@ -135,7 +135,7 @@ In 1986, Konami developed this arcade game titled "[Vs. The Goonies.](https://in
 
 _Konami's logo_
 
-In 1986, Konami also developed and released the most well-known "The Goonies" video game for the Famicom alongside the MSX version. Unlike the previous entries, it offered a more faithful adaptation of the movie's story and characters. You played as Mikey, exploring intricate levels, solving puzzles, and rescuing your captured Goonie friends. This version eventually received a localized release for the NES in North America and Europe in 1987. It became a popular title, remembered for its challenging gameplay and exploration elements.
+In 1986, Konami also developed and released the most well-known "The Goonies" video game for the Famicom alongside the MSX version. This version for the NES unlike the previous entries, it offered a more faithful adaptation of the movie's story and characters. You played as Mikey, exploring intricate levels, solving puzzles, and rescuing your captured Goonie friends. This version eventually received a localized release for the NES in North America and Europe in 1987. It became a popular title, remembered for its challenging gameplay and exploration elements.
 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/73efb043-24b4-4c34-b7b6-acdc20020be1)
 
