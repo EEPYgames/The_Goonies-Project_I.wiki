@@ -87,7 +87,9 @@ _Different game cartridges_
 
 * _**Display:**_ The first MSX computers, which fell under the MSX1 standard, primarily used the Texas Instruments [TMS9918A](https://en.wikipedia.org/wiki/TMS9918) Video Display Processor (VDP). This VDP offered several video modes, but the most common characteristics were displayed text and graphics in a format with 256 horizontal pixels and 192 vertical pixels and a maximum of 16 colors on the screen at a time, although there was a wider selection of colors available (64) from which these 16 could be chosen.
 
-There wasn't a strict limit on the number of sprites the first MSX could draw per [scanline](https://en.wikipedia.org/wiki/Scan_line) due to limitations in the hardware and how it handled sprites, plus they were drawn horizontaly left to right. It depended on the complexity and positioning of the sprites being drawn at that moment. In theory, you could potentially fit all 32 sprites on a scanline if they were very simple and positioned close together. However, in practice, achieving this would be challenging and likely result in visual glitches due to the limited drawing time.
+   There wasn't a strict limit on the number of sprites the first MSX could draw per [scanline](https://en.wikipedia.org/wiki/Scan_line) due to 
+limitations in the hardware and how it handled sprites, plus they were drawn horizontaly left to right. It depended on the complexity and positioning of the sprites being drawn at that moment. In theory, you could potentially fit all 32 sprites on a scanline if they were very simple and positioned 
+close together. However, in practice, achieving this would be challenging and likely result in visual glitches due to the limited drawing time.
 
 * _**Original resolution:**_ The original resolution of the first MSX was 256 x 192 pixels. This means the display could show a grid of 256 horizontal dots and 192 vertical dots.
 
