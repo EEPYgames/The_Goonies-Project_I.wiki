@@ -22,6 +22,12 @@ In this version of The Goonies (for MSX) we play as Sloth (a character who was m
 
 ## Stage 1
 
+| Traps |      |      |
+| ----- | ---- | ---- |
+|Stalactite| They are in the ceiling of the cave and will fall if you get close to them, the player can protect themselves with a yellow helmet||
+|Water Drop| They fall from certain points of the ceiling with a constant frequency, the player can protect themselves with a gray waterproof clothing||
+|Waterfall| A waterfall flows with a constant frequency, the player can protect themselves with blue waterproof clothing ||
+||||
 
 
 
