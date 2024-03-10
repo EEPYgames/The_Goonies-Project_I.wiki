@@ -106,7 +106,8 @@ This rephrased version focuses on the unique aspects of the MSX version, highlig
 
 ## Difficulty
 
-In general, we could say the game has a very lineal and standard difficulty line, introducing enemies and traps gradually adding more difficulty over time. When the player has already learnt how to deal with a particular trap or enemy, the game combines them creating a new challenge.
+In general, we could say the game has a very lineal and standard difficulty line, introducing enemies and traps gradually adding more difficulty over time. When the player has already learnt how to deal with a particular trap or enemy, the game combines them creating a new challenge. However, despite introducing enemies gradually in each screen, most of them are introduced in the first stage. The game does not have specific enemies for each area, it combines the enemies from previous areas with new ones (which are not a lot, because as said before, most of them are presented on the first stage).
+Overall, we couldn't say that the game starts easy, as lots of enemies that appear throughout the game are introduced at the beginning, in this aspect we consider the game starts with a medium difficulty and it increases little by little until reaching a considerably hard level at the end of the game.
 
 # Controls
 
