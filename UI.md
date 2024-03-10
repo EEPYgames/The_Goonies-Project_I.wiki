@@ -22,9 +22,14 @@ Afterwards, the first sequence of the game appears, where the Goonies form a lin
 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/3448050c-9092-4840-a39d-b7c8db254792)
 
-Lastly, an image very similar to the one previous to the sequence appears, the only difference being some twinkling text at the bottom of the screen which reads "Play Start".
+Then, an image very similar to the one previous to the sequence appears, the only difference being some twinkling text at the bottom of the screen which reads "Play Start".
 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/99cca1ca-4443-4b4c-be0a-a2bf1ae1b6e0)
+
+Finally, an image with the current stage appears.
+
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/ed89ac90-b181-4186-bb13-07bc222eb803)
+
 
 ## Stage Clear
 
@@ -46,9 +51,7 @@ When the player's HP gets to zero, a game over screen will appear
 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/d714991f-9bbf-43dc-a298-6f280dba4f90)
 
-After the Game Over screen, another screen with the current stage will appear.
-
-![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/d6f6e104-d00c-456b-bfe8-eddedeab2f9a)
+After the Game Over screen, the player will be redirected to the start screen.
 
 ## End of the Game
 
@@ -74,6 +77,6 @@ Pink: It shows whether the player has a key or not (only a single key can be car
 
 Light Blue: It indicates how many of the Goonies have been rescued in the current stage.
 
-
-
 # UI navigation map
+
+![GooniesUINavigationMap](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/989a8a0f-0eed-4409-be85-95d400610d4d)
