@@ -41,7 +41,7 @@ In this version of The Goonies (for MSX) we play as Sloth (a character who was m
 
 On Stage 2, the same traps as in Stage 1 are found. 
 
-On Stage 2 we can find the same enemies as in Stage 1, but some more enemies are introduces, these enemies are:
+We can find the same enemies as in Stage 1, but some more enemies are introduces, these enemies are:
 
 
 | Enemies |      |      |
