@@ -108,7 +108,7 @@ This rephrased version focuses on the unique aspects of the MSX version, highlig
 
 # Controls
 
-The game mainly uses the keyboard cursor keys or the joystick if you hade one.
+The game mainly uses the keyboard cursor keys or the joystick if you have one.
 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/093c35f3-1cca-4f51-b904-8bd09657b19d)
 
