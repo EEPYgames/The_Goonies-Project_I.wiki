@@ -131,7 +131,7 @@ And additionaly:
 - _**UP + LEFT:**_ Jump diagonally left.
 - _**UD + RIGHT:**_ Jump diagonally right.
 
-- _**SPACEBAR**_ Punch. You can combine it with any of the other keys to punch in motion.
+- _**SPACEBAR:**_ Punch. You can combine it with any of the other keys to punch in motion.
 
 ![Captura de pantalla 2024-03-10 210651](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/282d4281-f074-4ee4-a5ec-3f8ebbc676f5)
 
