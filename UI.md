@@ -1,13 +1,13 @@
 ## INDEX
 
-- Game workflow
-   - Stage Clear
-   - Game Over
-   - End of the game
+- [Game workflow](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/UI#Game-workflow)
+   - [Stage Clear](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/UI#Stage-Clear)
+   - [Game Over](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/UI#Game-Over)
+   - [End of the game](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/UI#End-of-the-stage)
 
-- HUD analysis
+- [HUD analysis](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/UI#HUD-analysis)
 
-- UI navigation map
+- [UI navigation map](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/UI#UI-navigation-map)
 
 # Game workflow
 
