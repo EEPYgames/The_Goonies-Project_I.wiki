@@ -17,5 +17,5 @@
 |When a stage has been cleared (Entering a blue door)|[Stage Clear](https://github.com/EEPYgames/The_Goonies-Project_I/blob/main/GooniesMusic/08_-_Goonies_-_MSX_-_Stage_Clear.ogg)|![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/3e61ddc3-4da7-4fe7-90c6-71d4b026583f)|
 # FX
 
- is the folder with all the sound effects the game in wav format.
+[Here](https://github.com/EEPYgames/The_Goonies-Project_I/tree/main/GooniesSoundEffects) is the folder with all the sound effects the game in wav format.
 
