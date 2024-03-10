@@ -2,7 +2,7 @@
 
 - Narrative structure
 
-- Analysis of each level
+- Analysis the level
 
 - Gameplay
 
@@ -14,7 +14,7 @@
 
 
 
-# Analysis of each level
+# Analysis the level
 
 
 
