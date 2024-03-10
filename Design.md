@@ -27,9 +27,13 @@ In this version of The Goonies (for MSX) we play as Sloth (a character who was m
 |Stalactite| They are in the ceiling of the cave and will fall if you get close to them, the player can protect themselves with a yellow helmet||
 |Water Drop| They fall from certain points of the ceiling with a constant frequency, the player can protect themselves with a gray waterproof clothing||
 |Waterfall| A waterfall flows with a constant frequency, the player can protect themselves with blue waterproof clothing ||
-||||
+|Hanging rock| A climbable rock linked to the ceiling with a chain moves up and down, the player will die instantly if they get crushed||
+|Water Vapor| Vapor exits pipes at with a constant frequency, the player can protect themselves with yellow waterproof clothing||
 
-
+| Enemies |      |      |
+| ----- | ---- | ---- |
+|Skeleton Head| Moves either left and right on the floor, jumping around on the floor or jumping when the player is near||
+|||
 
 # Gameplay
 
