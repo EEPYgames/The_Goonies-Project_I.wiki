@@ -58,7 +58,7 @@ On stage 3 the traps used remain the same. The enemies used are almost the same 
 | ----- | ---- | ---- |
 |Grey Enemy| Moves at the same speed as the player, attacks shooting musical notes in three directions in front of it, these notes can go through walls and floors|![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/8dccda86-d4b8-441b-ab22-4943766b0ab1)|
 
-Stage 4
+## Stage 4
 
 On Stage 4 the enemies are the same as in Stage 3, but the yellow enemy does appear and the blue and green enemy don't.
 The traps used are the same as in the previous stages, but a new one is introduced.
@@ -66,6 +66,11 @@ The traps used are the same as in the previous stages, but a new one is introduc
 | Traps |      |      |
 | ----- | ---- | ---- |
 |Pillar of fire| When the player approaches, a pilar of fire is emitted from the floor|![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/a214f881-8b7d-4081-83ea-46988108ea67)|
+
+## Stage 5
+
+In this last stage, all the traps we have seen before are used and a new one is introduced: the wall.
+Regarding the enemies, all of them which have been used before also appear in this stage and a new one is introduced.
 
 # Gameplay
 
