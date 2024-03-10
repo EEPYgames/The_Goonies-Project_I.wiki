@@ -92,9 +92,11 @@ Throughout the levels we encounter many items, each with its particular powerup.
 
 Items with a ▲ mark behind them have an effect during all the game, and items without an ▲ mark disappear after a certain time.
 
-![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/735c2827-bf58-4e27-a3b9-51f6be8c1fae)
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/f0e1c778-a85f-44a5-bba7-552585935747)
 
 We also can find items that don't provide any powerup, but have other functions.
+
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/84e75f42-2ebe-425d-9481-5babeb77826f)
 
 # Gameplay
 
