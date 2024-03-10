@@ -15,6 +15,12 @@
 
 
 4. [UI](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/UI)
+* [Game workflow](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/UI#Game-workflow)
+   * [Stage Clear](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/UI#Stage-Clear)
+   * [Game Over](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/UI#Game-Over)
+   * [End of the game](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/UI#End-of-the-stage)
+* [HUD analysis](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/UI#HUD-analysis)
+* [UI navigation map](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/UI#UI-navigation-map)
 
 5. [Audio](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Audio)
 * In-game music
