@@ -70,7 +70,15 @@ The traps used are the same as in the previous stages, but a new one is introduc
 ## Stage 5
 
 In this last stage, all the traps we have seen before are used and a new one is introduced: the wall.
-Regarding the enemies, all of them which have been used before also appear in this stage and a new one is introduced.
+Regarding the enemies, all of them which have been used before also appear in this stage and a new one is introduced: the ghost.
+
+| Traps |      |      |
+| ----- | ---- | ---- |
+|The Wall| A Wall multiplies from the ceiling, if the player is crushed they will instantly die|![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/1c84480e-f8a2-4a48-80b0-cf092ba2301f)|
+
+| Enemies |      |      |
+| ----- | ---- | ---- |
+|The ghost| Moves towards the player going through floors and walls, needs to receive 5 punches in order to be killed|![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/b176a916-0d2c-4054-bb23-ba9831bbdc22)|
 
 # Gameplay
 
