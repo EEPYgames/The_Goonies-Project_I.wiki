@@ -9,6 +9,8 @@
    - [Stage 4](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Stage-4)
    - [Stage 5](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Stage-5)
 
+   - [ITEMS](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#ITEMS)
+
 - [Gameplay](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Gameplay)
 
 - [Mechanics](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Design#Mechanics)
@@ -84,6 +86,10 @@ Regarding the enemies, all of them which have been used before also appear in th
 | Enemies |      |      |
 | ----- | ---- | ---- |
 |The ghost| Moves towards the player going through floors and walls, needs to receive 5 punches in order to be killed|![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/b176a916-0d2c-4054-bb23-ba9831bbdc22)|
+
+##ITEMS
+
+
 
 # Gameplay
 
