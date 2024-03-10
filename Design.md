@@ -113,6 +113,10 @@ Overall, we couldn't say that the game starts easy, as lots of enemies that appe
 
 The player can move side to side, climb vines and jump. The game is kind of simple in this aspect, as the powerups which the player obtains throughout the game do not affect its movement. There is not a double jump or a dash for instance, but the game does not need it, it works perfectly well in its simplicity.
 
+## Enemies Movement
+
+There are different enemies, some share movement and other can have multiple patterns of movement. 
+
 # Controls
 
 The game mainly uses the keyboard cursor keys or the joystick if you have one.
