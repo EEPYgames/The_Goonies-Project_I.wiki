@@ -100,6 +100,10 @@ This rephrased version focuses on the unique aspects of the MSX version, highlig
 
 The game mainly uses the keyboard cursor keys or the joystick if you hade one.
 
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/3b78e021-e90b-4e13-b02d-dd8e662ccf10)
+
+_One of the many models of MSX home computers_
+
 - _**UP:**_ Jump straight up, climb up the vines.
 - _**LEFT:**_ Go to the left.
 - _**RIGHT:**_ Go to the right.
@@ -109,6 +113,10 @@ And additionaly:
 
 - _**UP + LEFT:**_ Jump diagonally left.
 - _**UD + RIGHT:**_ Jump diagonally right.
+
+![Captura de pantalla 2024-03-10 210651](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/282d4281-f074-4ee4-a5ec-3f8ebbc676f5)
+
+_Controls from the original manual of The Goonies, 1986, for the MSX_
 
 The rest of the actions were done automatically (or partially). For example:
 
