@@ -50,6 +50,17 @@ We can find the same enemies as in Stage 1, but some more enemies are introduces
 |Red enemy| Moves fast and fires a gun while always following the player|![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/78e6471d-4f6b-498c-9e3f-cd93d78dd62c)|
 |Skeleton| Attacks throwing bones to the player|![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/22f35e35-59bb-456d-932a-c031627ee2ff)|
 
+## Stage 3
+
+On stage 3 the traps used remain the same. The enemies used are almost the same as in stage 2, but the yellow enemy does not appear and a gray enemy is introduced.
+
+| Enemies |      |      |
+| ----- | ---- | ---- |
+|Grey Enemy| Moves at the same speed as the player, attacks shooting musical notes in three directions in front of it, these notes can go through walls and floors|![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/8dccda86-d4b8-441b-ab22-4943766b0ab1)|
+
+Stage 4
+| Enemies |      |      |
+| ----- | ---- | ---- |
 
 # Gameplay
 
