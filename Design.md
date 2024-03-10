@@ -116,6 +116,18 @@ The player can move side to side, climb vines and jump. The game is kind of simp
 ## Enemies Movement
 
 There are different enemies, some share movement and other can have multiple patterns of movement. 
+The skeleton head for instance can move either left and right on the floor, jumping around on the floor or jumping when the player is near.
+Some others like the ones of the Fratelli gang share movements, like the yellow and blue enemy, which have the same pattern the only difference being that one moves slower than the other. 
+To see the movement of each enemy in detail see the tables above.
+
+## Punching
+
+Punching (by pressing the spacebar) is the only way the player can deal damage to enemies in this version of the Goonies (MSX), unlike the NES version where the player has bombs for instance. Most enemies die or get knocked out with only one punch, but others like the ghost need five punches.
+The punch can be combined with other movement keys to punch while moving.
+
+## Score
+
+
 
 # Controls
 
