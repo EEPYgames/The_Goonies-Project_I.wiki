@@ -23,8 +23,8 @@
 * [UI navigation map](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/UI#UI-navigation-map)
 
 5. [Audio](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Audio)
-* In-game music
-* FX
+* [In-game music](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Audio#In-game-music)
+* [FX](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Audio#FX)
 
 6. [Art](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Art)
 * [Mood analysis & Concept art](https://github.com/EEPYgames/The_Goonies-Project_I/wiki/Art#Mood-analysis-&-Concept-art)
