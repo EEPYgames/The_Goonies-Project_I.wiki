@@ -88,7 +88,13 @@ Regarding the enemies, all of them which have been used before also appear in th
 
 ## ITEMS
 
+Throughout the levels we encounter many items, each with its particular powerup. In this table we can find these.
 
+Items with a ▲ mark behind them have an effect during all the game, and items without an ▲ mark disappear after a certain time.
+
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/735c2827-bf58-4e27-a3b9-51f6be8c1fae)
+
+We also can find items that don't provide any powerup, but have other functions.
 
 # Gameplay
 
@@ -127,6 +133,9 @@ The punch can be combined with other movement keys to punch while moving.
 
 ## Score
 
+Each enemy defeated or action has a number of points assigned, in this table we can see this number of points.
+
+![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/5e566d55-9a62-4838-a061-e489498c2d04)
 
 
 # Controls
