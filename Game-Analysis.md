@@ -10,7 +10,9 @@
 
 # Genre
 
-[The Goonies](https://en.wikipedia.org/wiki/The_Goonies_(MSX_video_game)) is a 1986 [platform game](https://en.wikipedia.org/wiki/Platformer) based on the film of the same name produced by [Konami](https://en.wikipedia.org/wiki/Konami) for the [Famicom](https://en.wikipedia.org/wiki/Nintendo_Entertainment_System) and [MSX](https://en.wikipedia.org/wiki/MSX) [home computer](https://en.wikipedia.org/wiki/Home_computer) in Japan. A [platformer](https://en.wikipedia.org/wiki/Platformer) is a sub-genre of [action video games](https://en.wikipedia.org/wiki/Action_game) in which the core objective is to move the player character between points in an environment. Additionaly, you can punch your way through enemies like bats and skulls and also collect items to aid your progress while trying to save all 7 Goonies in each stage. 
+[The Goonies](https://en.wikipedia.org/wiki/The_Goonies_(MSX_video_game)) is a 1986 [platform game](https://en.wikipedia.org/wiki/Platformer) based on the film of the same name produced by [Konami](https://en.wikipedia.org/wiki/Konami) for the [Famicom](https://en.wikipedia.org/wiki/Nintendo_Entertainment_System) and [MSX](https://en.wikipedia.org/wiki/MSX) [home computer](https://en.wikipedia.org/wiki/Home_computer) in Japan. A [platformer](https://en.wikipedia.org/wiki/Platformer) is a sub-genre of [action video games](https://en.wikipedia.org/wiki/Action_game) in which the core objective is to move the player character between points in an environment. Additionaly, you can punch your way through enemies like bats and skulls and also collect items to aid your progress while trying to save all 7 Goonies in each stage.
+
+Moreover, in this version of the game there's additional difficulty by only letting you carry 1 key at a time, and only having one life, though passwords are provided between stages to help with progress.
 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/6c2068a6-7d7a-4230-98a6-6847553ca294)
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777582/77c268cf-1929-4163-aa67-8e4cb7c8d134)
