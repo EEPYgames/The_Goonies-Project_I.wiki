@@ -68,17 +68,17 @@ A text saying "Good Enough!" appears on top, then it changes to "Goonies!" and i
 
 ![GooniesScreenshot](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/57004d0f-2a7d-43b8-81b1-b661f15f60f2)
 
-Red: At the top, the high score is indicated (HI) and below the high score, the current score is indicated.
+**_Red:_** At the top, the high score is indicated (HI) and below the high score, the current score is indicated.
 
-Yellow: At the top we can see the health bar (VIT) and below the experience bar (EXP).
+_**Yellow:**_ At the top we can see the health bar (VIT) and below the experience bar (EXP).
 
-Blue: It indicates the scene (left) and the screen (right) the player is in.
+**_Blue:_** It indicates the scene (left) and the screen (right) the player is in.
 
-Green: It shows the objects the player has picked up.
+_**Green:**_ It shows the objects the player has picked up.
 
-Pink: It shows whether the player has a key or not (only a single key can be carried at a time).
+**_Pink:_** It shows whether the player has a key or not (only a single key can be carried at a time).
 
-Light Blue: It indicates how many of the Goonies have been rescued in the current stage.
+_**Light Blue:**_ It indicates how many of the Goonies have been rescued in the current stage.
 
 # UI navigation map
 
