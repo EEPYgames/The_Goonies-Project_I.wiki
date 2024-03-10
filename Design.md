@@ -139,6 +139,13 @@ Each enemy defeated or action has a number of points assigned, in this table we 
 
 ![image](https://github.com/EEPYgames/The_Goonies-Project_I/assets/159777685/5e566d55-9a62-4838-a061-e489498c2d04)
 
+## Powerups
+
+Certain Items can help the player by giving them power ups, some effects last forever and others disappear after certain conditions, these items and their functions are explained in detail in the table above in the "Items" section.
+
+## EXP
+
+The EXP bar has a function: Whenever the bar reaches its maximum, it will make the health bar (VIT) increase a little.
 
 # Controls
 
