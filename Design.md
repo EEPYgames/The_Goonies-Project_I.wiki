@@ -126,6 +126,8 @@ _One of the many models of MSX home computers_
 - _**RIGHT:**_ Go to the right.
 - _**DOWN:**_ Climb down the vines.
 
+- _**SPACEBAR**_ Punch.
+
 And additionaly:
 
 - _**UP + LEFT:**_ Jump diagonally left.
